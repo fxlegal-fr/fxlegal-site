@@ -67,7 +67,7 @@
   <!--billets-->
   <url>
     <loc>https://fxlegal.fr/billets/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/billets/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/"/>
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>https://fxlegal.fr/billets/pilote-ia-autour-du-modele/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/billets/pilote-ia-autour-du-modele/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/ai-pilot-around-the-model/"/>
@@ -83,7 +83,7 @@
   </url>
   <url>
     <loc>https://fxlegal.fr/billets/devis-ia-savoir-faire/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/billets/devis-ia-savoir-faire/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/quotes-ai-know-how/"/>
@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://fxlegal.fr/billets/ia-juniors-transmission/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/billets/ia-juniors-transmission/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/ai-juniors-learning/"/>
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://fxlegal.fr/en/notes/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/billets/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/"/>
@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>https://fxlegal.fr/en/notes/ai-pilot-around-the-model/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-23</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/billets/pilote-ia-autour-du-modele/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/ai-pilot-around-the-model/"/>
@@ -115,7 +115,7 @@
   </url>
   <url>
     <loc>https://fxlegal.fr/en/notes/quotes-ai-know-how/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-16</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/billets/devis-ia-savoir-faire/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/quotes-ai-know-how/"/>
@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>https://fxlegal.fr/en/notes/ai-juniors-learning/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-11-09</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/billets/ia-juniors-transmission/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/ai-juniors-learning/"/>
