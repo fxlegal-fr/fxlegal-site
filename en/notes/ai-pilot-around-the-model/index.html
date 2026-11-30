@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your AI pilot failed? Look at what was around the model · François-Xavier Le Gal</title>
+<!--seo--><link rel="canonical" href="https://fxlegal.fr/en/notes/ai-pilot-around-the-model/">
+<link rel="alternate" hreflang="fr" href="https://fxlegal.fr/billets/pilote-ia-autour-du-modele/">
+<link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/ai-pilot-around-the-model/">
+<link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/billets/pilote-ia-autour-du-modele/">
+<meta property="og:url" content="https://fxlegal.fr/en/notes/ai-pilot-around-the-model/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Your AI pilot failed? Look at what was around the model · François-Xavier Le Gal">
+<meta property="og:description" content="When an AI pilot disappoints, the model takes the blame. Most of the time, what was missing was the software around it: tests, limits, a trace.">
+<meta property="og:image" content="https://fxlegal.fr/assets/img/fx-portrait.jpg">
+<meta property="og:locale" content="en_GB"><!--/seo-->
+<meta name="description" content="When an AI pilot disappoints, the model takes the blame. Most of the time, what was missing was the software around it: tests, limits, a trace."><meta name="theme-color" content="#07040B">
+<link rel="icon" href="/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Notes · François-Xavier Le Gal" href="/en/notes/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Your AI pilot failed? Look at what was around the model", "description": "When an AI pilot disappoints, the model takes the blame. Most of the time, what was missing was the software around it: tests, limits, a trace.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "en", "mainEntityOfPage": "https://fxlegal.fr/en/notes/ai-pilot-around-the-model/", "image": "https://fxlegal.fr/assets/img/fx-portrait.jpg", "author": {"@type": "Person", "@id": "https://fxlegal.fr/#fx", "name": "François-Xavier Le Gal", "url": "https://fxlegal.fr/"}, "publisher": {"@type": "Person", "@id": "https://fxlegal.fr/#fx", "name": "François-Xavier Le Gal", "url": "https://fxlegal.fr/"}}</script>
+<style>
+@font-face{font-family:"Outfit";src:url(/assets/fonts/Outfit-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Outfit";font-weight:700;src:url(/assets/fonts/Outfit-Bold.ttf) format("truetype");font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#07040B;color:#E4DCEE;font-family:"Outfit",system-ui,sans-serif;font-size:17px;line-height:1.65}
+.w{max-width:720px;margin:0 auto;padding:28px 16px 56px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:56px}
+header img{height:30px;width:auto;display:block}
+header nav{display:flex;gap:18px;align-items:center;font-size:15px}
+header nav a{color:#B9AFC6;text-decoration:none}header nav a:hover{color:#F6F2FA}
+header nav .lg{color:#B8A6FF;font-weight:700}
+.eyebrow{color:#B8A6FF;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+h1{color:#F6F2FA;font-size:clamp(32px,6vw,46px);letter-spacing:-.028em;line-height:1.1;margin-bottom:20px}
+.chapo{color:#D9D0E6;font-size:20px;line-height:1.5;margin-bottom:40px}
+article h2{color:#F6F2FA;font-size:24px;letter-spacing:-.015em;line-height:1.25;margin:44px 0 14px}
+article p,article li{color:#C9BFD6}
+article p{margin-bottom:18px}
+article ol,article ul{margin:0 0 22px 22px}article li{margin-bottom:12px;padding-left:4px}
+article strong{color:#F6F2FA}
+article blockquote{border-left:3px solid #8E7BFF;padding:4px 0 4px 18px;margin:0 0 22px;color:#E4DCEE;font-size:19px}
+a{color:#B8A6FF}
+.sig{display:flex;gap:16px;align-items:center;margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12)}
+.sig img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
+.sig p{color:#B9AFC6;font-size:15px;line-height:1.5}
+.ctas{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;color:#fff;background:linear-gradient(120deg,#5B3FD9,#8E2FA8 55%,#C0284F)}
+.ctas .tous{font-weight:700;text-decoration:none}
+.liste{list-style:none}
+.liste li{padding:22px 0;border-top:1px solid rgba(255,255,255,.1)}
+.liste li:last-child{border-bottom:1px solid rgba(255,255,255,.1)}
+.liste time{display:block;color:#8F84A0;font-size:14px;margin-bottom:4px}
+.liste a{color:#F6F2FA;font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.3;text-decoration:none}
+.liste a:hover{color:#B8A6FF}
+.liste p{color:#B9AFC6;margin-top:6px;font-size:16px}
+.intro{color:#B9AFC6;font-size:18px;margin-bottom:36px}
+.rss{font-size:14px;margin-top:28px}
+footer{border-top:1px solid rgba(255,255,255,.08)}footer .w{padding-top:22px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13.5px;color:#8F84A0}
+footer a{color:#8F84A0}
+</style><script src="/assets/consent.js" defer></script>
+</head>
+<body><div class="w">
+<header><a href="/en/"><img src="/assets/logo/fx-logo.svg" alt="fx."></a><nav><a href="/en/notes/">Notes</a><a class="lg" href="/billets/pilote-ia-autour-du-modele/" hreflang="fr">FR</a></nav></header>
+<article>
+<p class="eyebrow"><time datetime="2026-11-30">30 November 2026</time> · 3 min read</p>
+<h1>Your AI pilot failed? Look at what was around the model</h1>
+<p class="chapo">When an AI pilot disappoints, the model takes the blame. Most of the time, what was missing was the software around it: tests, limits, a trace.</p>
+<p>The same AI model can shine in a demo and become unusable three weeks later in your customer service. In between, the model has not changed. What changed is everything it was asked to do on its own.</p>
+<p>When a pilot disappoints, the reflex is to look for a better model. I start with another question: what was around it? Engineers call this the harness: all the software that feeds the model its data, frames what it does and checks what it produces.</p>
+<h2>What a test really proves</h2>
+<p>For five years I was deputy CEO of Mr Suricate, a test automation software company. In my talks on software testing, I always came back to the same question: what does this test really prove? A passing test is worth nothing if it does not check the right thing.</p>
+<p>With AI, the question is the same, only sharper. A model always answers, with the same confidence whether it is right or wrong. Without an outside check, nobody knows which.</p>
+<h2>Five things most often missing</h2>
+<ol><li><strong>The right data at the right time.</strong> The model only knows what it is shown. If it reads last year’s price list or an incomplete customer record, it will answer wrong with confidence. Knowing which data it sees, where it comes from and when it was last updated is part of the job.</li><li><strong>Test cases drawn from your real work.</strong> Twenty to fifty real requests, with the expected answer, replayed before go-live and every time the instructions or the model change.</li><li><strong>Limits set by the software.</strong> Writing “never change a price” in the instructions is not enough. The agent should simply not have the right to do it.</li><li><strong>A trace of every action.</strong> What the agent read, decided and did, available to the person who answers for it.</li><li><strong>Recovery without duplicates.</strong> When a step fails halfway, the system resumes where it stopped, without sending the same invoice twice.</li></ol>
+<p>None of these five depends on the model chosen. All of them are software quality, a craft that existed long before AI.</p>
+<h2>The model comes last</h2>
+<p>I would rather have a modest model well surrounded than a powerful one left alone. Choosing the model still matters, but it comes late: if the rest is solid, switching is easy, and the test cases tell you straight away whether the new one does better.</p>
+<h2>Three questions for a CEO</h2>
+<p>Before approving an AI project, three questions are enough to judge how serious it is. Which cases was it tested on? What is it technically unable to do? Where can we see what it did yesterday?</p>
+<p>If the team or the provider answers quickly and precisely, the project is in good hands. If not, changing the model will not fix anything.</p>
+</article>
+<div class="sig"><img src="/assets/img/fx-portrait.jpg" alt=""><p>François-Xavier Le Gal, fractional head of AI transformation. 25 years between business and tech, in France and abroad.</p></div>
+<div class="ctas"><a class="btn" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener">Book 30 minutes</a><a class="tous" href="/en/notes/">All notes →</a></div>
+</div>
+<footer><div class="w"><span>An organisation built for your ambitions.</span><span><a href="/en/">fxlegal.fr</a> · <a href="/en/legal/">Legal notice and personal data</a></span></div></footer>
+</body></html>
