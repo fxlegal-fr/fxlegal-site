@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Votre pilote d’IA a échoué ? Regardez ce qu’il y avait autour du modèle · François-Xavier Le Gal</title>
+<!--seo--><link rel="canonical" href="https://fxlegal.fr/billets/pilote-ia-autour-du-modele/">
+<link rel="alternate" hreflang="fr" href="https://fxlegal.fr/billets/pilote-ia-autour-du-modele/">
+<link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/ai-pilot-around-the-model/">
+<link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/billets/pilote-ia-autour-du-modele/">
+<meta property="og:url" content="https://fxlegal.fr/billets/pilote-ia-autour-du-modele/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Votre pilote d’IA a échoué ? Regardez ce qu’il y avait autour du modèle · François-Xavier Le Gal">
+<meta property="og:description" content="Quand un pilote d’IA déçoit, on accuse le modèle. Le plus souvent, c’est le logiciel autour qui manquait : des tests, des limites, une trace.">
+<meta property="og:image" content="https://fxlegal.fr/assets/img/fx-portrait.jpg">
+<meta property="og:locale" content="fr_FR"><!--/seo-->
+<meta name="description" content="Quand un pilote d’IA déçoit, on accuse le modèle. Le plus souvent, c’est le logiciel autour qui manquait : des tests, des limites, une trace."><meta name="theme-color" content="#07040B">
+<link rel="icon" href="/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Billets · François-Xavier Le Gal" href="/billets/flux.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Votre pilote d’IA a échoué ? Regardez ce qu’il y avait autour du modèle", "description": "Quand un pilote d’IA déçoit, on accuse le modèle. Le plus souvent, c’est le logiciel autour qui manquait : des tests, des limites, une trace.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "fr", "mainEntityOfPage": "https://fxlegal.fr/billets/pilote-ia-autour-du-modele/", "image": "https://fxlegal.fr/assets/img/fx-portrait.jpg", "author": {"@type": "Person", "@id": "https://fxlegal.fr/#fx", "name": "François-Xavier Le Gal", "url": "https://fxlegal.fr/"}, "publisher": {"@type": "Person", "@id": "https://fxlegal.fr/#fx", "name": "François-Xavier Le Gal", "url": "https://fxlegal.fr/"}}</script>
+<style>
+@font-face{font-family:"Outfit";src:url(/assets/fonts/Outfit-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Outfit";font-weight:700;src:url(/assets/fonts/Outfit-Bold.ttf) format("truetype");font-display:swap}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#07040B;color:#E4DCEE;font-family:"Outfit",system-ui,sans-serif;font-size:17px;line-height:1.65}
+.w{max-width:720px;margin:0 auto;padding:28px 16px 56px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:56px}
+header img{height:30px;width:auto;display:block}
+header nav{display:flex;gap:18px;align-items:center;font-size:15px}
+header nav a{color:#B9AFC6;text-decoration:none}header nav a:hover{color:#F6F2FA}
+header nav .lg{color:#B8A6FF;font-weight:700}
+.eyebrow{color:#B8A6FF;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+h1{color:#F6F2FA;font-size:clamp(32px,6vw,46px);letter-spacing:-.028em;line-height:1.1;margin-bottom:20px}
+.chapo{color:#D9D0E6;font-size:20px;line-height:1.5;margin-bottom:40px}
+article h2{color:#F6F2FA;font-size:24px;letter-spacing:-.015em;line-height:1.25;margin:44px 0 14px}
+article p,article li{color:#C9BFD6}
+article p{margin-bottom:18px}
+article ol,article ul{margin:0 0 22px 22px}article li{margin-bottom:12px;padding-left:4px}
+article strong{color:#F6F2FA}
+article blockquote{border-left:3px solid #8E7BFF;padding:4px 0 4px 18px;margin:0 0 22px;color:#E4DCEE;font-size:19px}
+a{color:#B8A6FF}
+.sig{display:flex;gap:16px;align-items:center;margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12)}
+.sig img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
+.sig p{color:#B9AFC6;font-size:15px;line-height:1.5}
+.ctas{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;color:#fff;background:linear-gradient(120deg,#5B3FD9,#8E2FA8 55%,#C0284F)}
+.ctas .tous{font-weight:700;text-decoration:none}
+.liste{list-style:none}
+.liste li{padding:22px 0;border-top:1px solid rgba(255,255,255,.1)}
+.liste li:last-child{border-bottom:1px solid rgba(255,255,255,.1)}
+.liste time{display:block;color:#8F84A0;font-size:14px;margin-bottom:4px}
+.liste a{color:#F6F2FA;font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.3;text-decoration:none}
+.liste a:hover{color:#B8A6FF}
+.liste p{color:#B9AFC6;margin-top:6px;font-size:16px}
+.intro{color:#B9AFC6;font-size:18px;margin-bottom:36px}
+.rss{font-size:14px;margin-top:28px}
+footer{border-top:1px solid rgba(255,255,255,.08)}footer .w{padding-top:22px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:13.5px;color:#8F84A0}
+footer a{color:#8F84A0}
+</style><script src="/assets/consent.js" defer></script>
+</head>
+<body><div class="w">
+<header><a href="/"><img src="/assets/logo/fx-logo.svg" alt="fx."></a><nav><a href="/billets/">Billets</a><a class="lg" href="/en/notes/ai-pilot-around-the-model/" hreflang="en">EN</a></nav></header>
+<article>
+<p class="eyebrow"><time datetime="2026-11-30">30 novembre 2026</time> · 3 min de lecture</p>
+<h1>Votre pilote d’IA a échoué ? Regardez ce qu’il y avait autour du modèle</h1>
+<p class="chapo">Quand un pilote d’IA déçoit, on accuse le modèle. Le plus souvent, c’est le logiciel autour qui manquait : des tests, des limites, une trace.</p>
+<p>Le même modèle d’IA peut briller en démonstration et devenir inutilisable trois semaines plus tard dans votre service client. Entre les deux, le modèle n’a pas changé. Ce qui a changé, c’est tout ce qu’on lui demandait de faire seul.</p>
+<p>Quand un pilote déçoit, le réflexe est de chercher un meilleur modèle. Je pose d’abord une autre question : qu’y avait-il autour ? Les ingénieurs appellent cet ensemble le harnais : tout le logiciel qui fournit au modèle ses données, encadre ce qu’il fait et vérifie ce qu’il produit.</p>
+<h2>Ce qu’un test prouve vraiment</h2>
+<p>J’ai été pendant cinq ans directeur général adjoint de Mr Suricate, un éditeur de tests automatisés. Dans mes conférences sur le test logiciel, je revenais toujours à la même question : qu’est-ce que ce test prouve vraiment ? Un test qui passe ne vaut rien s’il ne vérifie pas la bonne chose.</p>
+<p>Avec l’IA, la question est la même, en plus aiguë. Un modèle répond toujours, avec le même aplomb qu’il ait raison ou tort. Sans vérification extérieure, personne ne sait lequel des deux.</p>
+<h2>Cinq choses qui manquent le plus souvent</h2>
+<ol><li><strong>Les bonnes données, au bon moment.</strong> Le modèle ne sait que ce qu’on lui montre. S’il lit un tarif de l’an dernier ou une fiche client incomplète, il répondra faux avec aplomb. Savoir quelles données il voit, d’où elles viennent et quand elles ont été mises à jour fait partie du travail.</li><li><strong>Des cas de test tirés de vos vrais usages.</strong> Vingt à cinquante demandes réelles, avec la réponse attendue, rejouées avant la mise en service et à chaque changement de consigne ou de modèle.</li><li><strong>Des limites posées par le logiciel.</strong> Écrire « ne modifie jamais un prix » dans les instructions ne suffit pas. L’agent ne doit tout simplement pas avoir le droit de le faire.</li><li><strong>Une trace de chaque action.</strong> Ce que l’agent a lu, décidé et fait, consultable par la personne qui en répond.</li><li><strong>Une reprise sans doublon.</strong> Quand une étape échoue en plein milieu, le système reprend là où il s’était arrêté, sans envoyer deux fois la même facture.</li></ol>
+<p>Aucune de ces cinq briques ne dépend du modèle choisi. Toutes relèvent de la qualité logicielle, un métier qui existait bien avant l’IA.</p>
+<h2>Le modèle vient en dernier</h2>
+<p>Je préfère un modèle modeste bien entouré à un modèle puissant laissé seul. Le choix du modèle reste utile, mais il arrive tard : si le reste est solide, on en change facilement, et les cas de test disent tout de suite si le nouveau fait mieux.</p>
+<h2>Trois questions pour un dirigeant</h2>
+<p>Avant de valider un projet d’IA, trois questions suffisent pour juger de son sérieux. Sur quels cas l’a-t-on testé ? Qu’est-ce qu’il n’a techniquement pas le droit de faire ? Où voit-on ce qu’il a fait hier ?</p>
+<p>Si l’équipe ou le prestataire répond vite et précisément, le projet est entre de bonnes mains. Sinon, changer de modèle ne réglera rien.</p>
+</article>
+<div class="sig"><img src="/assets/img/fx-portrait.jpg" alt=""><p>François-Xavier Le Gal, directeur de la transformation IA à temps partagé. 25 ans entre business et tech, à Nantes et à l’international.</p></div>
+<div class="ctas"><a class="btn" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener">Échanger 30 minutes</a><a class="tous" href="/billets/">Tous les billets →</a></div>
+</div>
+<footer><div class="w"><span>Votre organisation au niveau de vos ambitions.</span><span><a href="/">fxlegal.fr</a> · <a href="/mentions/">Mentions légales et données personnelles</a></span></div></footer>
+</body></html>
