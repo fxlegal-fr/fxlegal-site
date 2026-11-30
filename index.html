@@ -1167,8 +1167,8 @@ html{scroll-padding-top:84px}
   var g = document.querySelector('#enjeux .grid'); if (!g) return;
   var cartes = [].slice.call(g.querySelectorAll('.pb:not(.masquee)')); if (!cartes.length) return;
   var en = document.documentElement.lang === 'en';
-  var NOMS = en ? { 'p-decisions': 'Everything comes to me', 'p-pilotage': 'Steering by gut feel', 'p-ia': 'AI all over the place', 'p-vente': 'Fragile sales', 'p-contrats': 'Security and contracts', 'p-international': 'Opening a country' }
-               : { 'p-devis': 'Devis et ADV', 'p-applis': 'Applis maison', 'p-decisions': 'Tout remonte à moi', 'p-pilotage': 'Marge par affaire', 'p-ia': 'L’IA dans tous les sens', 'p-vente': 'Prospection et CRM', 'p-contrats': 'Sécurité et contrats', 'p-international': 'Ouvrir un pays' };
+  var NOMS = en ? { 'p-decisions': 'Everything comes to me', 'p-devis': 'Response times', 'p-applis': 'App dependency', 'p-pilotage': 'Margin per deal', 'p-ia': 'Return on AI', 'p-vente': 'Sales growth', 'p-contrats': 'Security and contracts', 'p-international': 'Opening a country' }
+               : { 'p-devis': 'Délais de réponse', 'p-applis': 'Dépendance à une appli', 'p-decisions': 'Tout remonte à moi', 'p-pilotage': 'Marge par affaire', 'p-ia': 'Retour sur l’IA', 'p-vente': 'Croissance commerciale', 'p-contrats': 'Sécurité et contrats', 'p-international': 'Ouvrir un pays' };
   var nav = document.createElement('div'); nav.className = 'tabs'; nav.setAttribute('role', 'tablist');
   var boutons = cartes.map(function (c, i) {
     var b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab');
