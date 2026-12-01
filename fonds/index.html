@@ -659,14 +659,27 @@ html{scroll-padding-top:84px}
 <script id="marque-fonds">try{sessionStorage.setItem("fx-vu-fonds","1")}catch(e){}</script>
 <style id="surtitre-aere">p.label+h1,p.label+h2{margin-top:12px}</style>
 <style id="retours-2511">.plus-tq{margin-top:18px}.plus-tq>summary{list-style:none;cursor:pointer;text-align:center;color:var(--acc);font-weight:600;font-size:15px}.plus-tq>summary::-webkit-details-marker{display:none}.plus-tq>summary::after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 0 3px 8px;transition:transform .25s}.plus-tq[open]>summary::after{transform:rotate(-135deg);margin-bottom:-1px}.plus-tq[open]>summary{margin-bottom:18px}.pb .in p.deja{border-left:2px solid var(--acc);padding-left:14px}</style>
+<style id="menu-mobile">
+.top .burger{display:none}
+@media(max-width:899px){
+.top{position:relative}
+.top .right{gap:12px}
+.top .burger{display:inline-grid;place-items:center;width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:none;color:var(--txt);cursor:pointer;padding:0}
+.top .burger svg{width:22px;height:22px}
+.top .burger .x{display:none}.top.ouvert .burger .x{display:block}.top.ouvert .burger .b{display:none}
+.top.ouvert nav.mp{display:flex;flex-direction:column;gap:2px;position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:60;padding:8px;background:#120C1A;border:1px solid rgba(255,255,255,.14);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.5);font-size:17px;color:var(--txt)}
+.top.ouvert nav.mp a{padding:14px 16px;border-radius:12px;font-weight:500;color:var(--txt)}
+.top.ouvert nav.mp a:active,.top.ouvert nav.mp a:focus-visible{background:rgba(184,166,255,.14)}
+}
+</style>
 </head>
 <body>
 
 <header class="w top">
   <a href="/" aria-label="Accueil"><img src="/assets/logo/fx-logo.svg" alt="fx."></a>
-  <nav class="mp"><a href="#enjeux">Vos enjeux</a><a href="#apport">Pour le fonds</a><a href="#demarrer">Travailler ensemble</a><a href="#difference">Parcours</a></nav>
-  <div class="right"><span class="lang"><b>FR</b> · <a href="/en/funds/" hreflang="en" lang="en">EN</a></span><a class="btn ghost offre" href="/offre/?src=fonds">Recevoir l’offre</a><a class="btn main rdv-menu" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" width="18" height="18">Échanger 30 minutes</a></div>
-</header>
+  <nav class="mp" id="menu-principal"><a href="#enjeux">Vos enjeux</a><a href="#apport">Pour le fonds</a><a href="#demarrer">Travailler ensemble</a><a href="#difference">Parcours</a></nav>
+  <div class="right"><span class="lang"><b>FR</b> · <a href="/en/funds/" hreflang="en" lang="en">EN</a></span><a class="btn ghost offre" href="/offre/?src=fonds">Recevoir l’offre</a><a class="btn main rdv-menu" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" width="18" height="18">Échanger 30 minutes</a><button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-principal"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+</header><script>(function(){var h=document.querySelector("header.top"),b=h&&h.querySelector(".burger");if(!b)return;b.addEventListener("click",function(){var o=h.classList.toggle("ouvert");b.setAttribute("aria-expanded",o)});h.querySelectorAll("nav.mp a").forEach(function(a){a.addEventListener("click",function(){h.classList.remove("ouvert");b.setAttribute("aria-expanded","false")})});document.addEventListener("click",function(e){if(!h.contains(e.target)){h.classList.remove("ouvert");b.setAttribute("aria-expanded","false")}})})();</script>
 
 <main>
 <div class="w hero">
