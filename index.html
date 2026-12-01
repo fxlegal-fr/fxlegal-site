@@ -869,7 +869,7 @@ html{scroll-padding-top:84px}
   <div>
     <p class="label">Contact</p>
     <h2>Faisons le point en 30 minutes</h2>
-    <p class="lead">Un premier échange sur vos priorités, sans engagement. Si un chantier se dessine, vous recevez une proposition écrite sous 48 heures.</p>
+    <p class="lead">Un premier échange sur vos priorités, sans engagement. Si un chantier se dessine, vous recevez une proposition écrite construite sur vos chiffres.</p>
     <p class="prescr">Administrateur, expert-comptable ou intégrateur ? J’interviens aussi dans les sociétés que vous accompagnez, à la demande de leur dirigeant et sous son autorité.</p>
     <div class="ctas" style="margin-top:26px"><a class="btn main" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" style="filter:brightness(0) invert(1)">Choisir un créneau</a></div>
     <p class="ou">Ou directement</p>
@@ -896,7 +896,7 @@ html{scroll-padding-top:84px}
     <details id="q-recruter"><summary>Pourquoi ne pas recruter un directeur à temps plein&nbsp;?</summary><p>Un recrutement prend plusieurs mois et un directeur à temps plein coûte plus de 150&nbsp;k€ chargés par an. Je suis opérationnel dès le premier mois, quelques jours par mois, et vous ajustez ou arrêtez à chaque fin de trimestre.</p></details>
     <details id="q-arret"><summary>Et si cela ne fonctionne pas&nbsp;?</summary><p>Chaque trimestre se termine par un bilan écrit par rapport aux chiffres de départ. Vous pouvez arrêter à ce moment-là. Ce qui a été mis en place reste chez vous, documenté.</p></details>
     <details id="q-audela"><summary>Intervenez-vous aussi au-delà de l’IA&nbsp;?</summary><p>Oui. Quand la confiance est là, la mission peut s’élargir à la direction générale à temps partagé : organisation et délégation, contrats grands comptes, ouverture d’un pays. Pour une entreprise de moins de 10&nbsp;M€, j’interviens aussi comme directeur des opérations à temps partagé (COO).</p></details>
-    <details id="q-prix"><summary>Combien cela coûte-t-il&nbsp;?</summary><p>Le diagnostic est à prix fixe, le même pour chaque entreprise. Pour la suite, le prix dépend du périmètre que vous me confiez. Après un premier échange de 30 minutes, vous recevez une proposition écrite sous 48 heures.</p></details>
+    <details id="q-prix"><summary>Combien cela coûte-t-il&nbsp;?</summary><p>Le diagnostic est à prix fixe, le même pour chaque entreprise. Pour la suite, le prix dépend du périmètre que vous me confiez. Après un premier échange de 30 minutes, vous recevez une proposition écrite construite sur vos chiffres.</p></details>
     <details id="q-outils"><summary>Travaillez-vous avec nos outils&nbsp;?</summary><p>Oui. Je pars de vos outils actuels et je n’impose aucun logiciel.</p></details>
     <details id="q-opco"><summary>La formation de nos équipes peut-elle être financée par notre OPCO&nbsp;?</summary><p>La formation de vos équipes fait partie de chaque mission, sur vos outils et vos propres cas. Une prise en charge par l’OPCO suppose que la formation soit portée par un organisme certifié Qualiopi, ce que je ne suis pas. Si ce financement compte pour vous, dites-le dès le premier échange&nbsp;: on regarde ensemble la formule possible avant de signer.</p></details>
     <details id="q-donnees"><summary>Que deviennent nos données avec l’IA&nbsp;?</summary><p>Elles restent dans votre base, chez votre hébergeur. Si un modèle d’IA externe est utilisé, vous le savez avant, et son contrat interdit la réutilisation de vos données. Chaque outil IA est testé sur vos cas réels avant d’être ouvert à l’équipe, et passe sept garde-fous avant sa mise en service. Pour chaque outil, vous savez par écrit où sont stockées vos données et dans quel pays tourne le modèle. Quand vos données l’exigent, on retient un modèle hébergé dans l’Union européenne. <a href="/offre/?src=faq-donnees">Voir le détail</a></p></details>
@@ -1120,7 +1120,7 @@ html{scroll-padding-top:84px}
       b.addEventListener('click', function () {
         envoyer({ avis: x[0] });
         if (x[0] === 'oui') { message("Merci, c\u2019est not\u00e9."); return; }
-        message("Désolé. Dites-moi ce que vous attendiez et laissez votre e-mail : je vous réponds moi-même, sous 48 heures.");
+        message("Désolé. Dites-moi ce que vous attendiez et laissez votre e-mail : je vous réponds moi-même.");
         var com = document.createElement('textarea'); com.maxLength = 600; com.placeholder = 'Ce que vous attendiez comme réponse (facultatif)'; com.setAttribute('aria-label', 'Ce que vous attendiez');
         var m = document.createElement('div'); m.className = 'mel';
         var e = document.createElement('input'); e.type = 'email'; e.autocomplete = 'email'; e.placeholder = "vous@entreprise.fr"; e.setAttribute('aria-label', 'E-mail');
@@ -1130,7 +1130,7 @@ html{scroll-padding-top:84px}
           var v = e.value.trim();
           if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { s.textContent = "Cette adresse ne semble pas valide."; e.focus(); return; }
           ok.disabled = true;
-          envoyer({ avis: 'non', email: v, commentaire: com.value.trim().slice(0, 600) }).then(function (r) { message(r && r.ok ? "Merci. Je vous \u00e9cris sous 48 heures, depuis fx@fxlegal.fr." : "L\u2019envoi n\u2019a pas abouti. \u00c9crivez-moi \u00e0 fx@fxlegal.fr."); });
+          envoyer({ avis: 'non', email: v, commentaire: com.value.trim().slice(0, 600) }).then(function (r) { message(r && r.ok ? "Merci. Je vous \u00e9cris moi-m\u00eame, depuis fx@fxlegal.fr." : "L\u2019envoi n\u2019a pas abouti. \u00c9crivez-moi \u00e0 fx@fxlegal.fr."); });
         }
         ok.addEventListener('click', valider);
         e.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); valider(); } });
