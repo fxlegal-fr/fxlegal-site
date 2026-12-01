@@ -67,11 +67,19 @@
   <!--billets-->
   <url>
     <loc>https://fxlegal.fr/articles/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/articles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/articles/"/>
+  </url>
+  <url>
+    <loc>https://fxlegal.fr/articles/clients-agents-ia/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/articles/clients-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/ai-agents-as-customers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/articles/clients-agents-ia/"/>
   </url>
   <url>
     <loc>https://fxlegal.fr/articles/pilote-ia-autour-du-modele/</loc>
@@ -99,11 +107,19 @@
   </url>
   <url>
     <loc>https://fxlegal.fr/en/notes/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/articles/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/articles/"/>
+  </url>
+  <url>
+    <loc>https://fxlegal.fr/en/notes/ai-agents-as-customers/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/articles/clients-agents-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/ai-agents-as-customers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/articles/clients-agents-ia/"/>
   </url>
   <url>
     <loc>https://fxlegal.fr/en/notes/ai-pilot-around-the-model/</loc>
