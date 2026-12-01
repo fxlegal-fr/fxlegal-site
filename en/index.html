@@ -427,37 +427,46 @@ html{scroll-padding-top:84px}
 /*/duo-v*/
 .fait{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12);font-size:15px;color:var(--card-txt)}.fait b{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:4px}
 .fonds-b{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;text-align:left;padding:36px 32px}.fonds-b h3{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.02em}.fonds-b p{color:#E4DCEE;margin-top:8px;max-width:36em}.fonds-b>div{flex:1 1 320px}
-
-/* 01/12 : schéma marketing → ventes → ADV */
-#metiers .chaine{display:grid;gap:14px;margin-top:36px;align-items:stretch}
-@media(min-width:900px){#metiers .chaine{grid-template-columns:1fr 34px 1fr 34px 1fr;gap:0}}
-#metiers .etape{background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:24px 22px}
-#metiers .etape .tete{display:flex;align-items:center;gap:14px;margin-bottom:12px}
-#metiers .etape .ic{width:48px;height:48px}
-#metiers .etape .ic img{width:24px;height:24px}
-#metiers .etape small{display:block;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
-#metiers .etape h3{font-size:21px;margin:0}
-#metiers .etape ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-#metiers .etape li{color:var(--card-txt);font-size:15.5px;line-height:1.45;padding-left:16px;position:relative}
-#metiers .etape li:before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--acc)}
-#metiers .etape li b{color:var(--txt)}
-#metiers .fleche{display:grid;place-items:center;color:var(--acc)}
-#metiers .fleche svg{width:26px;height:26px}
-@media(max-width:899px){#metiers .fleche{height:18px}#metiers .fleche svg{transform:rotate(90deg);width:22px;height:22px}}
-#metiers .socle{margin-top:14px;border-radius:26px;padding:22px;background:linear-gradient(125deg,rgba(42,30,130,.55),rgba(86,24,122,.45) 46%,rgba(126,18,50,.45));border:1px solid rgba(184,166,255,.35)}
-#metiers .socle .tete{display:flex;align-items:center;gap:14px}
-#metiers .socle h3{font-size:19px;margin:0}
-#metiers .socle p{color:var(--card-txt);margin:10px 0 0;font-size:15.5px;line-height:1.5}
-#metiers .puces{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-#metiers .puces span{font-size:14px;font-weight:600;padding:7px 13px;border-radius:999px;background:rgba(7,4,11,.45);border:1px solid rgba(255,255,255,.16);color:var(--txt)}
-#metiers .demain{margin-top:14px;border-radius:26px;padding:22px;border:1px dashed rgba(184,166,255,.45)}
-#metiers .demain .tete{display:flex;align-items:center;gap:14px}
-#metiers .demain h3{font-size:19px;margin:0}
-#metiers .demain .tete small{display:block;color:var(--mut);font-size:14px;font-weight:500;margin-top:2px}
-#metiers .demain ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
-@media(min-width:760px){#metiers .demain ul{grid-template-columns:repeat(3,1fr)}}
-#metiers .demain li{color:var(--card-txt);font-size:15px;line-height:1.45}
-#metiers .demain li b{display:block;color:var(--txt);font-size:16px;margin-bottom:2px}
+/* 01/12 v2 : schéma interactif marketing → ventes → ADV */
+#metiers .flux{margin-top:34px}
+#metiers .rail{display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:start;max-width:860px;margin:0 auto}
+#metiers .noeud{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;width:150px;-webkit-tap-highlight-color:transparent}
+#metiers .noeud .rond{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:rgba(150,125,255,.10);border:1.5px solid rgba(150,125,255,.30);transition:transform .25s,box-shadow .25s,background .25s}
+#metiers .noeud .rond img{width:40px;height:40px}
+#metiers .noeud b{font-size:19px;color:var(--txt)}
+#metiers .noeud small{display:block;font-size:14px;color:var(--mut);margin-top:-6px}
+#metiers .noeud:hover .rond{transform:translateY(-3px)}
+#metiers .noeud[aria-pressed="true"] .rond{background:var(--gp);border-color:transparent;box-shadow:0 0 0 4px rgba(184,166,255,.18),0 10px 34px rgba(138,104,240,.45);transform:scale(1.06)}
+#metiers .noeud:focus-visible .rond{outline:2px solid var(--acc);outline-offset:4px}
+#metiers .lien{position:relative;height:2px;margin-top:48px;background:linear-gradient(90deg,rgba(184,166,255,.25),rgba(199,61,118,.45))}
+#metiers .lien:after{content:"";position:absolute;right:-2px;top:-5px;border:6px solid transparent;border-left:9px solid rgba(199,61,118,.7);border-right:0}
+#metiers .lien i{position:absolute;top:-5px;left:0;width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 0 14px 3px rgba(184,166,255,.9);animation:fx-glisse 2.6s linear infinite}
+#metiers .lien+.noeud+.lien i{animation-delay:1.3s}
+@keyframes fx-glisse{0%{left:0;opacity:0}12%{opacity:1}88%{opacity:1}100%{left:calc(100% - 12px);opacity:0}}
+#metiers .bas{display:grid;gap:12px;margin:26px auto 0;max-width:860px}
+@media(min-width:760px){#metiers .bas{grid-template-columns:1fr auto}}
+#metiers .tuile{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 18px;border-radius:22px;border:1.5px solid rgba(184,166,255,.30);background:linear-gradient(125deg,rgba(42,30,130,.45),rgba(86,24,122,.35) 46%,rgba(126,18,50,.35));transition:box-shadow .25s,border-color .25s;-webkit-tap-highlight-color:transparent}
+#metiers .tuile.demain{border-style:dashed;background:none}
+#metiers .tuile b{font-size:16.5px;color:var(--txt)}
+#metiers .tuile .ic{width:42px;height:42px}
+#metiers .tuile .ic img{width:21px;height:21px}
+#metiers .tuile .puces{display:flex;flex-wrap:wrap;gap:6px}
+#metiers .tuile .puces span{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px;background:rgba(7,4,11,.45);border:1px solid rgba(255,255,255,.14);color:var(--card-txt)}
+#metiers .tuile[aria-pressed="true"]{border-color:var(--acc);box-shadow:0 0 0 4px rgba(184,166,255,.15),0 10px 30px rgba(138,104,240,.3)}
+#metiers .tuile:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+#metiers .panneau{max-width:860px;margin:18px auto 0;min-height:150px}
+#metiers .panneau>div{border-radius:24px;padding:22px 24px;background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);animation:fx-entre .35s ease}
+#metiers .panneau h3{font-size:19px;margin:0 0 12px}
+#metiers .panneau ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media(min-width:760px){#metiers .panneau ul{grid-template-columns:repeat(3,1fr);gap:18px}}
+#metiers .panneau li{color:var(--card-txt);font-size:15.5px;line-height:1.45;padding-left:16px;position:relative}
+#metiers .panneau li:before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+#metiers .panneau li b{color:var(--txt)}
+#metiers .panneau p{margin:12px 0 0;color:var(--mut);font-size:14.5px}
+#metiers .astuce{text-align:center;color:var(--mut);font-size:14.5px;margin-top:14px}
+@keyframes fx-entre{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:759px){#metiers .noeud{width:96px;gap:8px}#metiers .noeud .rond{width:72px;height:72px}#metiers .noeud .rond img{width:30px;height:30px}#metiers .noeud b{font-size:15.5px}#metiers .noeud small{font-size:12.5px}#metiers .lien{margin-top:36px;min-width:22px}}
+@media(prefers-reduced-motion:reduce){#metiers .lien i{animation:none;display:none}#metiers .panneau>div{animation:none}}
 </style>
 <style id="preuves-sous-css">.droite .preuves-sous{order:99;margin-top:22px;text-align:center}</style>
 <style id="lien-pdf-css">.lien-pdf{margin-top:14px;font-size:15px}.lien-pdf a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}</style>
@@ -815,12 +824,15 @@ html{scroll-padding-top:84px}
 <section id="metiers" style="padding-top:72px;padding-bottom:8px"><div class="w">
   <p class="label">Your teams</p>
   <h2>More sales, higher margins: one single chain</h2>
-  <p class="lead">Marketing, sales and the order desk work from the same data. AI moves each request from one team to the next, with no re-keying. Every gain is measured in your company, before and after go-live.</p>
-  <div class="chaine"><div class="etape"><div class="tete"><span class="ic"><img src="/assets/pictos/global.svg" alt=""></span><div><small>01 · Marketing</small><h3>Attract</h3></div></div><ul><li>Articles and posts drawn from an interview with your experts.</li><li>What Google and AI assistants say about you, tracked and corrected.</li><li>Every inbound request enriched before it reaches sales.</li></ul></div><div class="fleche" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h13m-5-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="etape"><div class="tete"><span class="ic"><img src="/assets/pictos/users-group-two-rounded.svg" alt=""></span><div><small>02 · Sales</small><h3>Convert</h3></div></div><ul><li>Every request qualified and passed to the right salesperson within 24&nbsp;hours.</li><li>A proposal prepared from the visit notes.</li><li>Deals to chase and clients who stopped ordering, flagged every Monday.</li></ul></div><div class="fleche" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h13m-5-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="etape"><div class="tete"><span class="ic"><img src="/assets/pictos/document-text.svg" alt=""></span><div><small>03 · Order desk</small><h3>Quote and deliver</h3></div></div><ul><li><b>Quotes prepared from your past quotes, with no re-keying. At Manitou Group, twice as fast.</b></li><li>Purchase orders read and entered in the ERP, discrepancies flagged.</li><li>The margin of every deal visible before signing.</li></ul></div></div>
-  <div class="socle"><div class="tete"><span class="ic"><img src="/assets/pictos/structure.svg" alt=""></span><h3>The foundation: your data, put in order</h3></div><p>One single source for all three teams. That is what makes quotes fast and accurate, and margin visible by client and by deal. A person approves every send.</p><div class="puces"><span>Catalogue and prices</span><span>Quote history</span><span>Clients and contacts</span><span>Margin by deal</span></div></div>
-  <div class="demain"><div class="tete"><span class="ic"><img src="/assets/pictos/rocket-2.svg" alt=""></span><div><h3>Next, to test with you</h3><small>A pilot first, on your own cases. Only what has proved itself gets rolled out.</small></div></div><ul><li><b>Self-service quotes</b>Your client configures the request online and gets a quote, which the order desk approves before it goes out.</li><li><b>Sales forecasting</b>Order book and pipeline read every week, to plan workload and purchasing ahead.</li><li><b>End-to-end ordering</b>From request to invoice with no re-keying, with a human approval at every step that commits you.</li></ul></div>
+  <p class="lead">A request comes in through marketing and comes out as a quote, with no re-keying. Every gain is measured in your company.</p>
+  <div class="flux" data-flux><div class="rail"><button type="button" class="noeud" data-k="mkt" aria-pressed="false" aria-controls="flux-p"><span class="rond"><img src="/assets/pictos/global.svg" alt=""></span><span><b>Marketing</b><small>Attract</small></span></button><span class="lien" aria-hidden="true"><i></i></span><button type="button" class="noeud" data-k="ventes" aria-pressed="false" aria-controls="flux-p"><span class="rond"><img src="/assets/pictos/users-group-two-rounded.svg" alt=""></span><span><b>Sales</b><small>Convert</small></span></button><span class="lien" aria-hidden="true"><i></i></span><button type="button" class="noeud" data-k="adv" aria-pressed="false" aria-controls="flux-p"><span class="rond"><img src="/assets/pictos/document-text.svg" alt=""></span><span><b>Order desk</b><small>Quote</small></span></button></div><div class="bas"><button type="button" class="tuile" data-k="data" aria-pressed="false" aria-controls="flux-p"><span class="ic"><img src="/assets/pictos/structure.svg" alt=""></span><b>Your data, put in order</b><span class="puces"><span>Catalogue and prices</span><span>Quote history</span><span>Clients</span><span>Margin by deal</span></span></button><button type="button" class="tuile demain" data-k="demain" aria-pressed="false" aria-controls="flux-p"><span class="ic"><img src="/assets/pictos/rocket-2.svg" alt=""></span><b>Next</b></button></div><p class="astuce">Tap a step to see what AI does there.</p><div class="panneau" id="flux-p" aria-live="polite"><div data-p="mkt" hidden><h3>Marketing · attract</h3><ul><li>Articles and posts drawn from your experts.</li><li>What Google and AI assistants say about you, tracked.</li><li>Every request enriched before it reaches sales.</li></ul></div><div data-p="ventes" hidden><h3>Sales · convert</h3><ul><li>Every request qualified and passed on within 24&nbsp;hours.</li><li>A proposal prepared from the visit notes.</li><li>Follow-ups and inactive clients flagged every Monday.</li></ul></div><div data-p="adv"><h3>Order desk · quote and deliver</h3><ul><li><b>Quotes prepared from your past quotes. At Manitou Group, twice as fast.</b></li><li>Purchase orders entered in the ERP, discrepancies flagged.</li><li>The margin of every deal visible before signing.</li></ul></div><div data-p="data" hidden><h3>The foundation: your data</h3><ul><li>One single source for marketing, sales and the order desk.</li><li>That is what makes quotes fast and accurate.</li><li>Margin tracked by client and by deal, every month.</li></ul><p>A person approves every send.</p></div><div data-p="demain" hidden><h3>Next, to test with you</h3><ul><li>Self-service quotes, approved by the order desk.</li><li>Sales forecasting, from the order book and the pipeline.</li><li>End-to-end ordering, from request to invoice.</li></ul><p>A pilot first, on your own cases. Only what has proved itself gets rolled out.</p></div></div></div>
   <p class="lead" style="margin-top:28px">And elsewhere in your operations, wherever there is margin to gain or wasted time to win back. The goal is never to cut headcount.</p>
   <p class="note"><a href="/en/offer/?src=cas" style="color:var(--acc)">Get the use cases, area by area (PDF)</a></p>
+<script>(function(){var f=document.querySelector('#metiers [data-flux]');if(!f)return;var b=f.querySelectorAll('[data-k]'),p=f.querySelectorAll('[data-p]'),t=null;
+function show(k){for(var i=0;i<b.length;i++)b[i].setAttribute('aria-pressed',b[i].getAttribute('data-k')===k?'true':'false');for(var j=0;j<p.length;j++)p[j].hidden=p[j].getAttribute('data-p')!==k;}
+for(var i=0;i<b.length;i++)b[i].addEventListener('click',function(){if(t){clearInterval(t);t=null}show(this.getAttribute('data-k'))});
+show('adv');var K=['mkt','ventes','adv','data','demain'];
+if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(!e[0].isIntersecting)return;o.disconnect();var n=0;show(K[0]);t=setInterval(function(){n++;if(n>=K.length){clearInterval(t);t=null;show('adv');return}show(K[n])},2600)},{threshold:.6});o.observe(f)}})();</script>
 </div></section>
 
 <section id="demarrer" style="padding-top:72px;padding-bottom:0"><div class="w">
