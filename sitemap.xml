@@ -146,4 +146,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/articles/ia-juniors-transmission/"/>
   </url>
   <!--/billets-->
+  <url>
+    <loc>https://fxlegal.fr/dsi/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/dsi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/cio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/dsi/"/>
+  </url>
+  <url>
+    <loc>https://fxlegal.fr/en/cio/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/dsi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/cio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/dsi/"/>
+  </url>
 </urlset>
