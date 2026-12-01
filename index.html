@@ -427,6 +427,37 @@ html{scroll-padding-top:84px}
 /*/duo-v*/
 .fait{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12);font-size:15px;color:var(--card-txt)}.fait b{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:4px}
 .fonds-b{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;text-align:left;padding:36px 32px}.fonds-b h3{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.02em}.fonds-b p{color:#E4DCEE;margin-top:8px;max-width:36em}.fonds-b>div{flex:1 1 320px}
+
+/* 01/12 : schéma marketing → ventes → ADV */
+#metiers .chaine{display:grid;gap:14px;margin-top:36px;align-items:stretch}
+@media(min-width:900px){#metiers .chaine{grid-template-columns:1fr 34px 1fr 34px 1fr;gap:0}}
+#metiers .etape{background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:24px 22px}
+#metiers .etape .tete{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+#metiers .etape .ic{width:48px;height:48px}
+#metiers .etape .ic img{width:24px;height:24px}
+#metiers .etape small{display:block;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+#metiers .etape h3{font-size:21px;margin:0}
+#metiers .etape ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+#metiers .etape li{color:var(--card-txt);font-size:15.5px;line-height:1.45;padding-left:16px;position:relative}
+#metiers .etape li:before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+#metiers .etape li b{color:var(--txt)}
+#metiers .fleche{display:grid;place-items:center;color:var(--acc)}
+#metiers .fleche svg{width:26px;height:26px}
+@media(max-width:899px){#metiers .fleche{height:18px}#metiers .fleche svg{transform:rotate(90deg);width:22px;height:22px}}
+#metiers .socle{margin-top:14px;border-radius:26px;padding:22px;background:linear-gradient(125deg,rgba(42,30,130,.55),rgba(86,24,122,.45) 46%,rgba(126,18,50,.45));border:1px solid rgba(184,166,255,.35)}
+#metiers .socle .tete{display:flex;align-items:center;gap:14px}
+#metiers .socle h3{font-size:19px;margin:0}
+#metiers .socle p{color:var(--card-txt);margin:10px 0 0;font-size:15.5px;line-height:1.5}
+#metiers .puces{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#metiers .puces span{font-size:14px;font-weight:600;padding:7px 13px;border-radius:999px;background:rgba(7,4,11,.45);border:1px solid rgba(255,255,255,.16);color:var(--txt)}
+#metiers .demain{margin-top:14px;border-radius:26px;padding:22px;border:1px dashed rgba(184,166,255,.45)}
+#metiers .demain .tete{display:flex;align-items:center;gap:14px}
+#metiers .demain h3{font-size:19px;margin:0}
+#metiers .demain .tete small{display:block;color:var(--mut);font-size:14px;font-weight:500;margin-top:2px}
+#metiers .demain ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}
+@media(min-width:760px){#metiers .demain ul{grid-template-columns:repeat(3,1fr)}}
+#metiers .demain li{color:var(--card-txt);font-size:15px;line-height:1.45}
+#metiers .demain li b{display:block;color:var(--txt);font-size:16px;margin-bottom:2px}
 </style>
 <style id="preuves-sous-css">.droite .preuves-sous{order:99;margin-top:22px;text-align:center}</style>
 <style id="lien-pdf-css">.lien-pdf{margin-top:14px;font-size:15px}.lien-pdf a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}</style>
@@ -782,15 +813,13 @@ html{scroll-padding-top:84px}
   <div class="securite" id="securite"><span class="ic"><img src="/assets/pictos/shield-check.svg" alt=""></span><div><h3>Dans chaque situation, une IA sous contrôle</h3><p>Je me branche sur vos outils sans les modifier. Chaque usage est testé sur vos cas réels avant sa mise en service, les accès sont validés par votre DSI et vos données restent chez vous. J’ai construit et piloté le SMSI d’un éditeur SaaS selon le référentiel ISO&nbsp;27001, sans certification. Pour chaque outil, je vous indique par écrit où sont stockées vos données et dans quel pays tourne le modèle d’IA. Pour la cybersécurité pointue, je m’appuie sur des partenaires de confiance.</p></div></div>
 </div></section>
 
-<section id="metiers" style="padding-top:72px;padding-bottom:8px"><div class="w diff">
+<section id="metiers" style="padding-top:72px;padding-bottom:8px"><div class="w">
   <p class="label">Vos équipes</p>
-  <h2>Là où l’IA rapporte d’abord</h2>
-  <p class="lead">Trois irritants que je retrouve dans presque chaque PME et ETI. Chaque gain se mesure chez vous, sur vos propres cas, avant et après la mise en service.</p>
-  <div class="grid g3">
-    <div class="card"><span class="ic"><img src="/assets/pictos/document-text.svg" alt=""></span><h3>Les devis qui traînent</h3><p>Des devis préparés à partir de vos historiques, sans ressaisie. Chez Manitou Group, deux fois plus rapides.</p></div>
-    <div class="card"><span class="ic"><img src="/assets/pictos/wallet-money.svg" alt=""></span><h3>La marge découverte trop tard</h3><p>La marge par client et par affaire chaque mois, avec une alerte dès qu’un client passe sous votre seuil.</p></div>
-    <div class="card"><span class="ic"><img src="/assets/pictos/chat-round.svg" alt=""></span><h3>Les demandes qui se perdent</h3><p>Chaque demande entrante qualifiée et transmise au bon commercial. Une personne valide chaque envoi.</p></div>
-  </div>
+  <h2>Plus de ventes, plus de marge&nbsp;: une seule chaîne</h2>
+  <p class="lead">Marketing, ventes et ADV travaillent sur les mêmes données. L’IA fait passer chaque demande d’une équipe à l’autre, sans ressaisie. Chaque gain se mesure chez vous, avant et après la mise en service.</p>
+  <div class="chaine"><div class="etape"><div class="tete"><span class="ic"><img src="/assets/pictos/global.svg" alt=""></span><div><small>01 · Marketing</small><h3>Attirer</h3></div></div><ul><li>Des articles et des posts tirés d’un entretien avec vos experts.</li><li>Ce que Google et les assistants IA disent de vous, suivi et corrigé.</li><li>Chaque demande entrante enrichie avant d’arriver aux ventes.</li></ul></div><div class="fleche" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h13m-5-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="etape"><div class="tete"><span class="ic"><img src="/assets/pictos/users-group-two-rounded.svg" alt=""></span><div><small>02 · Ventes</small><h3>Convertir</h3></div></div><ul><li>Chaque demande qualifiée et transmise au bon commercial sous 24&nbsp;heures.</li><li>Une proposition préparée à partir des notes de visite.</li><li>Les affaires à relancer et les clients qui ne commandent plus, repérés chaque lundi.</li></ul></div><div class="fleche" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h13m-5-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="etape"><div class="tete"><span class="ic"><img src="/assets/pictos/document-text.svg" alt=""></span><div><small>03 · ADV</small><h3>Chiffrer et livrer</h3></div></div><ul><li><b>Des devis préparés à partir de vos historiques, sans ressaisie. Chez Manitou Group, deux fois plus rapides.</b></li><li>Les bons de commande lus et saisis dans l’ERP, écarts signalés.</li><li>La marge de chaque affaire visible avant de signer.</li></ul></div></div>
+  <div class="socle"><div class="tete"><span class="ic"><img src="/assets/pictos/structure.svg" alt=""></span><h3>Le socle&nbsp;: vos données, remises en ordre</h3></div><p>Une seule source pour les trois équipes. C’est elle qui rend les devis rapides et justes, et la marge visible par client et par affaire. Une personne valide chaque envoi.</p><div class="puces"><span>Catalogue et prix</span><span>Historique des devis</span><span>Clients et contacts</span><span>Marge par affaire</span></div></div>
+  <div class="demain"><div class="tete"><span class="ic"><img src="/assets/pictos/rocket-2.svg" alt=""></span><div><h3>Demain, à tester avec vous</h3><small>Un pilote d’abord, sur vos cas. On ne généralise que ce qui a fait ses preuves.</small></div></div><ul><li><b>Le devis en libre-service</b>Votre client configure sa demande en ligne et reçoit un devis, que l’ADV valide avant envoi.</li><li><b>La prévision des ventes</b>Le carnet et le pipeline lus chaque semaine, pour anticiper la charge et les achats.</li><li><b>La commande de bout en bout</b>De la demande à la facture sans ressaisie, avec une validation humaine aux étapes qui engagent.</li></ul></div>
   <p class="lead" style="margin-top:28px">Et ailleurs dans vos opérations, dès qu’il y a de la marge à gagner ou du temps perdu à récupérer. L’objectif n’est jamais de réduire vos effectifs.</p>
   <p class="note"><a href="/offre/?src=cas" style="color:var(--acc)">Recevoir les cas d’usage, domaine par domaine (PDF)</a></p>
 </div></section>
