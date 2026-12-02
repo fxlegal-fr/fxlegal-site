@@ -746,6 +746,28 @@ html{scroll-padding-top:84px}
 .top.ouvert nav.mp a:active,.top.ouvert nav.mp a:focus-visible{background:rgba(184,166,255,.14)}
 }
 </style>
+<style id="passe-0212">
+/* 02/12 : passe d'allègement de l'accueil */
+#enjeux details.securite{display:block;padding:0}
+#enjeux details.securite summary{list-style:none;cursor:pointer;display:flex;gap:18px;align-items:center;padding:20px 24px}
+#enjeux details.securite summary::-webkit-details-marker{display:none}
+#enjeux details.securite summary h3{margin:0 0 4px}
+#enjeux details.securite summary p{margin:0;color:var(--card-txt)}
+#enjeux details.securite summary .plus{display:inline-block;margin-top:6px;color:var(--acc);font-weight:600;font-size:14.5px}
+#enjeux details.securite[open] summary .plus{display:none}
+#enjeux details.securite .in{padding:0 24px 22px 96px}
+#enjeux details.securite .in p{margin:0}
+@media(max-width:640px){#enjeux details.securite summary{flex-direction:row;padding:18px}#enjeux details.securite .in{padding:0 18px 18px}}
+@media(max-width:759px){#demarrer .g4{grid-template-columns:1fr 1fr;gap:20px 14px}#demarrer .num{font-size:26px;margin-bottom:6px}#demarrer .card{padding:14px 0 0!important}#demarrer .card h3{font-size:17px}#demarrer .card p{font-size:14px;line-height:1.45}}
+.publics{display:grid;gap:14px}
+@media(min-width:760px){.publics{grid-template-columns:1fr 1fr}}
+.publics .stmt{margin:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:16px;padding:28px 26px}
+.publics .stmt h3{font-size:clamp(20px,2.2vw,24px)}
+.faq .autres{border:0;background:none}
+.faq .autres>summary{justify-content:center;color:var(--acc);font-weight:600;font-size:16px;padding:14px}
+.faq .autres[open]>summary{display:none}
+.faq .autres .faq{margin-top:0}
+</style>
 </head>
 <body>
 
@@ -823,7 +845,7 @@ html{scroll-padding-top:84px}
       <div class="in"><p>Ouvrir un pays est un projet comme un autre : il lui faut un responsable, un budget, des étapes et des critères pour continuer ou arrêter. Sans cela, il coûte du temps sans rien rapporter.</p><p>Je cadre l’ouverture avec vous (marché visé, offre adaptée, contrats, partenaires et aides publiques), puis je pilote les premiers mois : salons, prospection, suivi des partenaires. J’ai passé 4 ans aux USA, exposé au CES et à la NRF, et travaillé avec Business France sur ces salons comme sur la prospection de l’Espagne.</p><p>En 90 jours&nbsp;: un plan d’ouverture chiffré, des premiers rendez-vous qualifiés sur place, et une décision claire en fin de trimestre&nbsp;: accélérer, ajuster ou arrêter.</p></div>
     </details>
   </div>
-  <div class="securite" id="securite"><span class="ic"><img src="/assets/pictos/shield-check.svg" alt=""></span><div><h3>Dans chaque situation, une IA sous contrôle</h3><p>Je me branche sur vos outils sans les modifier. Chaque usage est testé sur vos cas réels avant sa mise en service, les accès sont validés par votre DSI et vos données restent chez vous. J’ai construit et piloté le SMSI d’un éditeur SaaS selon le référentiel ISO&nbsp;27001, sans certification. Pour chaque outil, je vous indique par écrit où sont stockées vos données et dans quel pays tourne le modèle d’IA. Pour la cybersécurité pointue, je m’appuie sur des partenaires de confiance.</p></div></div>
+  <details class="securite" id="securite"><summary><span class="ic"><img src="/assets/pictos/shield-check.svg" alt=""></span><div><h3>Dans chaque situation, une IA sous contrôle</h3><p>Vos outils restent intacts, vos données restent chez vous.</p><span class="plus">Voir comment</span></div></summary><div class="in"><p>Je me branche sur vos outils sans les modifier. Chaque usage est testé sur vos cas réels avant sa mise en service, les accès sont validés par votre DSI et vos données restent chez vous. J’ai construit et piloté le SMSI d’un éditeur SaaS selon le référentiel ISO&nbsp;27001, sans certification. Pour chaque outil, je vous indique par écrit où sont stockées vos données et dans quel pays tourne le modèle d’IA. Pour la cybersécurité pointue, je m’appuie sur des partenaires de confiance.</p></div></details>
 </div></section>
 
 <section id="metiers" style="padding-top:72px;padding-bottom:8px"><div class="w">
@@ -907,15 +929,7 @@ if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'
   <p class="billets-tous"><a href="/articles/">Tous les articles →</a></p>
 </div></section>
 
-<section id="dsi" style="padding-top:0;padding-bottom:24px"><div class="w"><div class="stmt fonds-b">
-  <div><h3>Vous êtes DSI d’une ETI&nbsp;?</h3><p>Je travaille avec votre DSI, pas à côté&nbsp;: je fais monter vos équipes en compétence sur l’IA, dans le cadre que vous fixez.</p></div>
-  <a class="btn main" href="/dsi/">Découvrir l’offre pour les DSI</a>
-</div></div></section>
-
-<section id="fonds" style="padding-top:0"><div class="w"><div class="stmt fonds-b">
-  <div><h3>Vous êtes un fonds ou un family office&nbsp;?</h3><p>J’interviens comme operating partner IA à temps partagé dans vos participations.</p></div>
-  <a class="btn main" href="/fonds/">Découvrir l’offre pour les fonds</a>
-</div></div></section>
+<section id="dsi" style="padding-top:0"><div class="w"><div class="publics"><div class="stmt"><div><h3>Vous êtes DSI d’une ETI&nbsp;?</h3><p>Je travaille avec votre DSI, pas à côté&nbsp;: je fais monter vos équipes en compétence sur l’IA, dans le cadre que vous fixez.</p></div><a class="btn main" href="/dsi/">L’offre pour les DSI</a></div><div class="stmt" id="fonds"><div><h3>Vous êtes un fonds ou un family office&nbsp;?</h3><p>J’interviens comme operating partner IA à temps partagé dans vos participations.</p></div><a class="btn main" href="/fonds/">L’offre pour les fonds</a></div></div></div></section>
 
 <section id="contact" style="padding-top:0"><div class="w"><p class="mot mot-chute">«&nbsp;Une entreprise qui grandit mérite un dirigeant qui a le temps de la diriger&nbsp;»</p></div>
 <div class="w contact">
@@ -939,22 +953,24 @@ if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'
   <p class="label">Questions fréquentes</p>
   <h2>Ce qu’on me demande souvent</h2>
   <div class="faq">
+    <details id="q-commencer"><summary>Par où commence-t-on&nbsp;?</summary><p>Par une tâche qui revient chaque semaine et dont le gain se mesure vite. Ensuite, un processus complet, puis un projet de plusieurs mois. On passe au niveau suivant quand les garde-fous tiennent. Le diagnostic situe chacune de vos équipes sur ces quatre niveaux.</p></details>
+    <details id="q-prix"><summary>Combien cela coûte-t-il&nbsp;?</summary><p>Le diagnostic est à prix fixe, le même pour chaque entreprise. Pour la suite, le prix dépend du périmètre que vous me confiez. Dès le premier échange de 30 minutes, vous repartez avec une première piste concrète, puis une proposition écrite si vous le souhaitez.</p></details>
+    <details id="q-jours"><summary>Combien de jours par mois&nbsp;?</summary><p>Quelques jours par mois, fixés au départ, avec un plafond écrit au contrat. Le niveau dépend de ce que vous me confiez : un pilotage (comité mensuel, suivi hebdomadaire, tableau de bord) ou une direction, avec des chantiers menés de bout en bout.</p></details>
     <details id="q-erp"><summary>Notre ERP est ancien et nos données sont en désordre. Est-ce un problème&nbsp;?</summary><p>Non. Je ne touche pas à l’ERP. Je pose des briques légères au-dessus de l’existant, sur la seule donnée utile à un cas précis, par exemple vos historiques de devis. Pendant le diagnostic, je vérifie comment y accéder&nbsp;: API, lecture de la base ou exports.</p></details>
+    <details id="q-donnees"><summary>Que deviennent nos données avec l’IA&nbsp;?</summary><p>Elles restent dans votre base, chez votre hébergeur. Si un modèle d’IA externe est utilisé, vous le savez avant, et son contrat interdit la réutilisation de vos données. Chaque outil IA est testé sur vos cas réels avant d’être ouvert à l’équipe, et passe sept garde-fous avant sa mise en service. Pour chaque outil, vous savez par écrit où sont stockées vos données et dans quel pays tourne le modèle. Quand vos données l’exigent, on retient un modèle hébergé dans l’Union européenne. <a href="/offre/?src=faq-donnees">Voir le détail</a></p></details>
+    <details id="q-arret"><summary>Et si cela ne fonctionne pas&nbsp;?</summary><p>Chaque trimestre se termine par un bilan écrit par rapport aux chiffres de départ. Vous pouvez arrêter à ce moment-là. Ce qui a été mis en place reste chez vous, documenté.</p></details>
+    <details id="q-recruter"><summary>Pourquoi ne pas recruter un directeur à temps plein&nbsp;?</summary><p>Un recrutement prend plusieurs mois et un directeur à temps plein coûte plus de 150&nbsp;k€ chargés par an. Je suis opérationnel dès le premier mois, quelques jours par mois, et vous ajustez ou arrêtez à chaque fin de trimestre.</p></details>
+    <details id="q-difference"><summary>Quelle différence avec un consultant ou un manager de transition&nbsp;?</summary><p>Un consultant rend des recommandations. Un manager de transition remplace quelqu’un à plein temps pendant quelques mois. Je pilote votre transformation à temps partagé, avec des objectifs écrits chaque trimestre, et je mène les chantiers jusqu’à la mise en service.</p></details>
+    <details class="autres"><summary>Voir les autres questions (8)</summary><div class="faq">
     <details id="q-appli"><summary>Nous avons une appli maison difficile à maintenir. Faut-il la refaire&nbsp;?</summary><p>Pas toujours. Je regarde d’abord si un outil du marché la remplace, puis si on peut la garder et brancher par-dessus. Si elle doit être refaite, je fixe son comportement par des tests automatisés, et la nouvelle version est vérifiée contre ces tests. Je ne refais que ce qui vous distingue.</p></details>
     <details id="q-equipes"><summary>Mes équipes sont déjà sous l’eau. Combien de temps cela leur prend-il&nbsp;?</summary><p>Quelques heures, pour valider le terrain. Je porte le projet. Et je ne leur ajoute pas un outil à remplir, je leur retire de la saisie.</p></details>
-    <details id="q-commencer"><summary>Par où commence-t-on&nbsp;?</summary><p>Par une tâche qui revient chaque semaine et dont le gain se mesure vite. Ensuite, un processus complet, puis un projet de plusieurs mois. On passe au niveau suivant quand les garde-fous tiennent. Le diagnostic situe chacune de vos équipes sur ces quatre niveaux.</p></details>
     <details id="q-prestataire"><summary>Notre prestataire ou notre éditeur ERP va intégrer de l’IA. Pourquoi vous&nbsp;?</summary><p>Ils livrent des fonctions génériques, les mêmes pour tous leurs clients. Je pars de votre chiffrage et de vos marges, et je travaille avec eux pour que l’outil serve votre rentabilité.</p></details>
     <details id="q-qui"><summary>Qui fait le travail, et que se passe-t-il si vous êtes absent&nbsp;?</summary><p>Je pilote chaque chantier jusqu’à la mise en service, avec vos équipes et vos prestataires actuels. Pour construire, je m’appuie sur une équipe partenaire&nbsp;: vous n’avez qu’un interlocuteur, moi. Tout est installé chez vous et documenté. J’en assure ensuite le suivi dans la durée, et vous restez libre de le confier à quelqu’un d’autre.</p></details>
-    <details id="q-jours"><summary>Combien de jours par mois&nbsp;?</summary><p>Quelques jours par mois, fixés au départ, avec un plafond écrit au contrat. Le niveau dépend de ce que vous me confiez : un pilotage (comité mensuel, suivi hebdomadaire, tableau de bord) ou une direction, avec des chantiers menés de bout en bout.</p></details>
-    <details id="q-difference"><summary>Quelle différence avec un consultant ou un manager de transition&nbsp;?</summary><p>Un consultant rend des recommandations. Un manager de transition remplace quelqu’un à plein temps pendant quelques mois. Je pilote votre transformation à temps partagé, avec des objectifs écrits chaque trimestre, et je mène les chantiers jusqu’à la mise en service.</p></details>
-    <details id="q-recruter"><summary>Pourquoi ne pas recruter un directeur à temps plein&nbsp;?</summary><p>Un recrutement prend plusieurs mois et un directeur à temps plein coûte plus de 150&nbsp;k€ chargés par an. Je suis opérationnel dès le premier mois, quelques jours par mois, et vous ajustez ou arrêtez à chaque fin de trimestre.</p></details>
-    <details id="q-arret"><summary>Et si cela ne fonctionne pas&nbsp;?</summary><p>Chaque trimestre se termine par un bilan écrit par rapport aux chiffres de départ. Vous pouvez arrêter à ce moment-là. Ce qui a été mis en place reste chez vous, documenté.</p></details>
     <details id="q-audela"><summary>Intervenez-vous aussi au-delà de l’IA&nbsp;?</summary><p>Oui. Quand la confiance est là, la mission peut s’élargir à la direction générale à temps partagé : organisation et délégation, contrats grands comptes, ouverture d’un pays. Pour une entreprise de moins de 10&nbsp;M€, j’interviens aussi comme directeur des opérations à temps partagé (COO).</p></details>
-    <details id="q-prix"><summary>Combien cela coûte-t-il&nbsp;?</summary><p>Le diagnostic est à prix fixe, le même pour chaque entreprise. Pour la suite, le prix dépend du périmètre que vous me confiez. Dès le premier échange de 30 minutes, vous repartez avec une première piste concrète, puis une proposition écrite si vous le souhaitez.</p></details>
     <details id="q-outils"><summary>Travaillez-vous avec nos outils&nbsp;?</summary><p>Oui. Je pars de vos outils actuels et je n’impose aucun logiciel.</p></details>
     <details id="q-opco"><summary>La formation de nos équipes peut-elle être financée par notre OPCO&nbsp;?</summary><p>La formation de vos équipes fait partie de chaque mission, sur vos outils et vos propres cas. Une prise en charge par l’OPCO suppose que la formation soit portée par un organisme certifié Qualiopi, ce que je ne suis pas. Si ce financement compte pour vous, dites-le dès le premier échange&nbsp;: on regarde ensemble la formule possible avant de signer.</p></details>
-    <details id="q-donnees"><summary>Que deviennent nos données avec l’IA&nbsp;?</summary><p>Elles restent dans votre base, chez votre hébergeur. Si un modèle d’IA externe est utilisé, vous le savez avant, et son contrat interdit la réutilisation de vos données. Chaque outil IA est testé sur vos cas réels avant d’être ouvert à l’équipe, et passe sept garde-fous avant sa mise en service. Pour chaque outil, vous savez par écrit où sont stockées vos données et dans quel pays tourne le modèle. Quand vos données l’exigent, on retient un modèle hébergé dans l’Union européenne. <a href="/offre/?src=faq-donnees">Voir le détail</a></p></details>
     <details id="q-international"><summary>Intervenez-vous à distance et à l’international&nbsp;?</summary><p>Oui. Je suis basé à Nantes et j’interviens en France et à l’international, en français et en anglais. Je me déplace sur site, à Paris, en région ou à l’étranger, pour les jours prévus chaque mois.</p></details>
+    </div></details>
   </div>
 </div></section>
 </main>
