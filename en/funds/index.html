@@ -637,7 +637,7 @@ html{scroll-padding-top:84px}
 .rdv-flottant{display:none!important}
 .diag-flottant{bottom:20px!important}
 }
-@media(max-width:899px){.top .rdv-menu{display:inline-flex!important;padding:10px 18px;font-size:15px}.top .rdv-menu img{display:none}.top .offre{display:none}}
+
 </style>
 <style id="preuves-css">.preuves{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);width:100%;max-width:680px;margin:28px auto 0;padding:0}.preuves li{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 14px;position:relative}.preuves li+li:before{content:"";position:absolute;left:0;top:8%;bottom:8%;width:1px;background:rgba(255,255,255,.12)}.preuves img{width:24px;height:24px;margin-bottom:10px}.preuves b{font-weight:700;font-size:20px;letter-spacing:-.02em;line-height:1.2;color:#F6F2FA}.preuves span{margin-top:3px;font-size:14px;line-height:1.35;color:#B9AFC6}@media(max-width:480px){.preuves{margin-top:24px}.preuves li{padding:0 8px}.preuves b{font-size:17px}.preuves span{font-size:13px}}</style><style id="preuves4-css">@media(max-width:600px){.preuves{grid-template-columns:repeat(2,1fr);row-gap:22px}.preuves li:nth-child(3):before{display:none}}</style><style id="intro-large">main section .lead{max-width:none;text-wrap:pretty}</style>
 <style id="fonds-coo">.g2p{grid-template-columns:1fr}@media(min-width:760px){.g2p{grid-template-columns:repeat(2,1fr)}}.parcours-toile{display:flex;flex-direction:column-reverse;gap:24px;margin-top:8px}@media(min-width:1000px){.g2p{grid-template-columns:repeat(3,1fr)}}.toile{margin:0 auto;text-align:center;max-width:640px;width:100%}.toile svg{width:100%;height:auto}.toile figcaption{color:var(--mut);font-size:14px;margin-top:8px}#temoignages .tq .who{align-items:flex-start}#temoignages .tq .nm span{min-height:2.8em}@media(min-width:900px){.hero .hb h1{max-width:none;font-size:clamp(34px,4.3vw,56px)}.hero h1 .l1{white-space:nowrap}}</style><style id="tq-bas">#temoignages .tq{display:flex;flex-direction:column}#temoignages .tq .who{margin-top:auto;padding-top:18px}</style>
@@ -654,7 +654,6 @@ html{scroll-padding-top:84px}
 
 </style>
 <style id="parcours-aere">.parcours-toile .g2p{row-gap:40px}</style>
-<style id="role-une-ligne">@media (min-width:1000px){p.role{margin-left:-80px;margin-right:-80px;white-space:nowrap}}</style>
 <style id="vers-offre-css">.vers-offre{margin:28px auto 0;text-align:center;color:var(--t2,#B9AFC6);font-size:17px;line-height:1.6}.vers-offre a{color:#B8A6FF;font-weight:600;text-decoration:none;white-space:nowrap}.vers-offre a:hover{text-decoration:underline}</style>
 <script id="marque-fonds">try{sessionStorage.setItem("fx-vu-fonds","1")}catch(e){}</script>
 <style id="surtitre-aere">p.label+h1,p.label+h2{margin-top:12px}</style>
@@ -671,6 +670,40 @@ html{scroll-padding-top:84px}
 .top.ouvert nav.mp a{padding:14px 16px;border-radius:12px;font-weight:500;color:var(--txt)}
 .top.ouvert nav.mp a:active,.top.ouvert nav.mp a:focus-visible{background:rgba(184,166,255,.14)}
 }
+</style>
+<style id="hero-ample">
+.role .role-suite{font-weight:500;color:var(--mut)}
+@media(min-width:900px){.hero .hb h1{font-size:clamp(34px,4.6vw,60px)}}
+.hero .hb{max-width:980px;min-height:calc(100svh - 150px);padding:0 0 64px;align-content:start}
+.hero .hb .titre-poste{margin-bottom:26px}
+.hero .hb .role br{display:none}.hero .hb .role .role-suite{display:block;text-wrap:balance}
+.hero .hb .role{margin-top:30px!important;max-width:720px;margin-left:auto;margin-right:auto;line-height:1.5;text-wrap:balance}
+.hero .hb .droite{max-width:720px;margin-top:44px}
+.hero .hb .droite .diag.replie{padding:22px 24px!important;border-radius:60px!important}
+.hero .hb .droite .diag.replie.bulle{--br:60px;--bd:118px;transform-origin:59px 50%}
+.hero .hb .droite .diag .ouvrir{gap:22px!important}
+.hero .hb .droite .diag .ouvrir .av,.hero .hb .droite .diag .ouvrir .av img{width:72px;height:72px}
+.hero .hb .droite .diag .ouvrir .av i{width:16px;height:16px}
+.hero .hb .droite .diag .ouvrir .tx{gap:9px!important}
+.hero .hb .droite .diag .ouvrir .tx .qn{font-size:15px}
+.hero .hb .droite .diag .ouvrir .tx>b{font-size:23px}
+.hero .hb .droite .diag .ouvrir .tx>span{font-size:17px;padding-top:12px;padding-bottom:12px}
+.hero .hb .droite .diag .ouvrir .go{width:66px!important;height:66px!important}
+.hero .hb .droite .diag .ouvrir .go svg{width:26px;height:26px}
+.hero .hb .droite .preuves{max-width:none;margin-top:48px}
+.hero .hb .droite .preuves li{padding:0 18px}
+.hero .hb .droite .preuves img{width:34px;height:34px;margin-bottom:14px}
+.hero .hb .droite .preuves b{font-size:32px;letter-spacing:-.03em}
+.hero .hb .droite .preuves span{margin-top:6px;font-size:15.5px}
+.hero .hb .droite .preuves-src{margin-top:26px;font-size:13px}
+@media(max-width:959px){.hero .hb{min-height:0;padding:20px 0 40px}.hero .hb .droite{max-width:600px;margin-top:36px}.hero .hb .role{max-width:600px}}
+@media(max-width:640px){.hero .hb{padding:16px 0 36px}.hero .hb .titre-poste{margin-bottom:20px}.hero .hb .role{margin-top:22px!important}.hero .hb .droite{margin-top:30px}
+.hero .hb .droite .diag.replie{padding:14px 12px!important;border-radius:50px!important}.hero .hb .droite .diag.replie.bulle{--br:50px;--bd:84px;transform-origin:42px 50%}
+.hero .hb .droite .diag .ouvrir{gap:10px!important}.hero .hb .droite .diag .ouvrir .av,.hero .hb .droite .diag .ouvrir .av img{width:52px;height:52px}.hero .hb .droite .diag .ouvrir .av i{width:13px;height:13px}
+.hero .hb .droite .diag .ouvrir .tx>b{font-size:17px!important}.hero .hb .droite .diag .ouvrir .tx>span{font-size:15px;padding-top:10px;padding-bottom:10px}
+.hero .hb .droite .diag .ouvrir .go{width:48px!important;height:48px!important}
+.hero .hb .droite .preuves{margin-top:36px;row-gap:28px}.hero .hb .droite .preuves li{padding:0 10px}.hero .hb .droite .preuves img{width:30px;height:30px;margin-bottom:10px}.hero .hb .droite .preuves b{font-size:26px}.hero .hb .droite .preuves span{font-size:14px}}
+@media(max-width:380px){.hero .hb .droite .diag .ouvrir .av,.hero .hb .droite .diag .ouvrir .av img{width:44px;height:44px}.hero .hb .droite .diag .ouvrir .tx>b{font-size:15.5px!important}.hero .hb .droite .diag .ouvrir .go{width:44px!important;height:44px!important}}
 </style>
 <style id="menu-pour-qui">
 /* 04/12 : entrée « Pour qui » et bouton auto-diagnostic */
@@ -737,7 +770,7 @@ html{scroll-padding-top:84px}
 <div class="w hero">
   <div>
     <div class="hb"><div><p class="titre-poste">Funds and family offices</p><h1><span class="l1">Fractional operating partner</span><br><span class="grad">for your portfolio companies</span></h1>
-    <p class="role">I act as COO alongside the CEO: a peer, not the shareholder’s auditor.</p></div><div class="droite">
+    <p class="role"><strong>I act as COO alongside the CEO.</strong><br><span class="role-suite">A peer, not the shareholder’s auditor.</span></p></div><div class="droite">
     <form class="card diag replie bulle" id="diag" novalidate>
       <button type="button" class="ouvrir" aria-expanded="false" aria-controls="diag-corps" aria-label="Ask François-Xavier your question"><span class="av"><img src="/assets/img/fx-portrait.jpg" alt="" width="56" height="56"><i></i></span><span class="tx"><small class="qn">François-Xavier Le&nbsp;Gal</small><b>What do you expect<s> for your portfolio companies</s>?</b><span aria-hidden="true">Ask your question, or describe a portfolio company</span></span><span class="go"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
       <button type="button" class="fermer" aria-label="Close" title="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
