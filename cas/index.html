@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deux cas, racontés en entier · François-Xavier Le Gal</title>
+<!--seo--><link rel="canonical" href="https://fxlegal.fr/cas/">
+<link rel="alternate" hreflang="fr" href="https://fxlegal.fr/cas/">
+<link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/cases/">
+<link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/cas/">
+<meta property="og:url" content="https://fxlegal.fr/cas/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Deux cas, racontés en entier · François-Xavier Le Gal">
+<meta property="og:description" content="Des devis deux fois plus rapides pour 1 050 concessionnaires, et une prospection tenue par une seule personne avec l’IA : la situation, ce que j’ai fait, mon rôle, le résultat.">
+<meta property="og:locale" content="fr_FR"><!--/seo-->
+<meta name="description" content="Des devis deux fois plus rapides pour 1 050 concessionnaires, et une prospection tenue par une seule personne avec l’IA : la situation, ce que j’ai fait, mon rôle, le résultat."><meta name="theme-color" content="#07040B">
+<link rel="icon" href="/favicon.ico">
+<style>
+@font-face{font-family:"Outfit";src:url(/assets/fonts/Outfit-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Outfit";font-weight:700;src:url(/assets/fonts/Outfit-Bold.ttf) format("truetype");font-display:swap}
+:root{--txt:#F6F2FA;--mut:#B9AFC6;--acc:#B8A6FF;--foot:#7A6F88;--g:linear-gradient(90deg,#8A68F0,#C73D76 58%,#AB1F38);--gd:linear-gradient(120deg,#33248F,#5E1A7A 48%,#7E1232)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#07040B;color:#E4DCEE;font-family:"Outfit",system-ui,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
+a{color:var(--acc)}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+.etroit{max-width:720px}
+.top{position:sticky;top:8px;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;width:calc(100% - 20px);max-width:1120px;margin:10px auto 0;padding:12px 18px;background:#07040B;border-radius:16px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.top img.logo{height:32px;width:auto;display:block}
+.top nav{display:none;gap:26px;font-size:15px}
+.top nav a{color:var(--mut);text-decoration:none}.top nav a:hover,.top nav a.on{color:var(--txt)}
+.top nav a.on{font-weight:700}
+.top .right{display:flex;align-items:center;gap:16px;font-size:14px}
+.top .lang{color:var(--mut)}.top .lang b{color:var(--acc)}.top .lang a{color:var(--mut);text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:13px 22px;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap;color:#fff;background:var(--gd);transition:filter .15s}
+.btn:hover{filter:brightness(1.15)}.btn img{width:20px;height:20px}
+.btn.ghost{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.18);color:var(--txt)}
+.top .btn{padding:9px 16px;font-size:14.5px}
+.top .btn span{display:none}
+@media(min-width:600px){.top .btn span{display:inline}}
+@media(min-width:1280px){.top nav{display:flex}}
+/* 04/12 : menu aligné sur l'accueil (« Pour qui », auto-diagnostic, burger) */
+.top{max-width:1380px}
+.top nav{align-items:center;gap:0}
+.top nav a,.top .pq>button{padding:9px 11px;border-radius:10px}
+.top .pq{position:relative}
+.top .pq>button{display:inline-flex;align-items:center;gap:6px;font:inherit;color:var(--mut);background:none;border:0;cursor:pointer;white-space:nowrap}
+.top .pq>button svg{width:15px;height:15px;transition:transform .2s}
+.top .pq.ouvert>button svg{transform:rotate(180deg)}
+.top .pq>button:hover,.top .pq.ouvert>button{color:var(--txt);background:rgba(184,166,255,.14)}
+.top .pq-l{display:none;position:absolute;left:0;top:calc(100% + 8px);z-index:70;min-width:250px;flex-direction:column;gap:2px;padding:8px;background:#120C1A;border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.top .pq.ouvert .pq-l{display:flex}
+.top .pq-l a{color:var(--txt)!important}
+.top .ad-menu{display:none;align-items:center;padding:8px 15px;font-size:14.5px;font-weight:700;border-radius:999px;border:1px solid rgba(184,166,255,.55);color:var(--txt);text-decoration:none;white-space:nowrap}
+.top .ad-menu:hover{background:rgba(184,166,255,.14)}
+.top .burger{display:none}
+.top nav .cta-mob{display:none}
+@media(min-width:900px){.top .ad-menu{display:inline-flex}}
+@media(max-width:1279px){
+.top .right{margin-left:auto;gap:12px}
+.top .burger{display:inline-grid;place-items:center;width:42px;height:42px;flex:none;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:none;color:var(--txt);cursor:pointer;padding:0}
+.top .burger svg{width:22px;height:22px}
+.top .burger .x{display:none}.top.ouvert .burger .x{display:block}.top.ouvert .burger .b{display:none}
+.top.ouvert nav{display:flex;flex-direction:column;align-items:stretch;gap:2px;position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:60;padding:8px;background:#120C1A;border:1px solid rgba(255,255,255,.14);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.5);font-size:17px;max-height:calc(100vh - 110px);overflow:auto}
+.top.ouvert nav a{padding:14px 16px;color:var(--txt)}
+.top .pq>button{display:none}
+.top .pq-l{display:flex;position:static;min-width:0;padding:0 0 6px;margin-bottom:4px;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.1);border-radius:0;box-shadow:none}
+.top .pq-l::before{content:attr(data-t);font-family:"DM Mono",monospace;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--foot);padding:10px 16px 4px}
+.top.ouvert nav .pq-l a{padding:12px 16px}
+}
+@media(min-width:900px) and (max-width:1279px){.top.ouvert nav{left:auto;width:380px}}
+@media(max-width:899px){
+.top nav .cta-mob{display:flex;flex-direction:column;gap:10px;padding:12px 8px 6px;margin-top:4px;border-top:1px solid rgba(255,255,255,.1)}
+.top.ouvert nav .cta-mob a{display:flex;justify-content:center;align-items:center;gap:9px;padding:14px 16px;border-radius:999px;font-weight:700;font-size:16px;border:1px solid rgba(184,166,255,.55)}
+}
+.halo{position:relative}
+.halo::before{content:"";position:absolute;left:50%;top:0;width:100%;max-width:900px;height:460px;transform:translate(-50%,-30%);background:radial-gradient(closest-side,rgba(142,123,255,.20),rgba(192,75,208,.08) 55%,transparent);pointer-events:none;z-index:-1}
+.entete{padding:72px 0 44px}
+.bandeau+.entete,.w+.entete{padding-top:40px}
+.eyebrow{display:inline-block;color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
+h1{color:var(--txt);font-size:clamp(36px,6vw,60px);letter-spacing:-.03em;line-height:1.06;margin-bottom:20px}
+.grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.intro{color:var(--mut);font-size:19px;max-width:640px}
+.cartes{display:grid;gap:20px;grid-template-columns:1fr;padding-bottom:64px}
+@media(min-width:900px){.cartes{grid-template-columns:repeat(3,1fr)}}
+.carte{position:relative;display:flex;flex-direction:column;gap:12px;padding:0 26px 28px;overflow:hidden;border-radius:26px;text-decoration:none;background:linear-gradient(180deg,#17121F,#0D0914) padding-box,linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.04)) border-box;border:1.5px solid transparent;transition:transform .15s}
+.carte:hover{transform:translateY(-3px);background:linear-gradient(180deg,#17121F,#0D0914) padding-box,linear-gradient(120deg,#8E7BFF,#C04BD0 55%,#F0587A) border-box;box-shadow:0 24px 90px -40px rgba(142,123,255,.55)}
+.vignette{display:block;width:calc(100% + 52px);margin:0 -26px 10px;aspect-ratio:1440/560;height:auto;object-fit:cover}
+.bandeau{display:block;width:100%;height:auto;aspect-ratio:1440/560;object-fit:cover;border-radius:26px;margin-top:28px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.picto{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:rgba(142,123,255,.12);box-shadow:inset 0 0 0 1px rgba(184,166,255,.25)}
+.picto img{width:28px;height:28px}
+.meta{color:var(--foot);font-size:14px}
+.carte h2{color:var(--txt);font-size:22px;letter-spacing:-.015em;line-height:1.25}
+.carte p{color:var(--mut);font-size:16px;line-height:1.55}
+.carte .lire{margin-top:auto;padding-top:6px;color:var(--acc);font-weight:700;font-size:15px}
+.appel{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between;padding:30px 28px;margin-bottom:72px;border-radius:26px;background:linear-gradient(180deg,#17121F,#0D0914) padding-box,linear-gradient(120deg,#8E7BFF,#C04BD0 55%,#F0587A) border-box;border:1.5px solid transparent}
+.appel p{color:var(--txt);font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.3;max-width:560px}
+.appel .actions{display:flex;flex-wrap:wrap;gap:12px}
+.rss{font-size:14px;color:var(--foot);margin:-48px 0 64px}.rss a{color:var(--foot)}
+.entete .picto{margin-bottom:22px}
+.chapo{color:#D9D0E6;font-size:21px;line-height:1.5}
+article{padding-bottom:16px}
+article h2{color:var(--txt);font-size:26px;letter-spacing:-.018em;line-height:1.25;margin:48px 0 14px}
+article p,article li{color:#C9BFD6}
+article p{margin-bottom:18px}
+article ol,article ul{margin:0 0 22px;padding-left:0;list-style:none;counter-reset:n}
+article li{position:relative;margin-bottom:14px;padding:16px 18px 16px 58px;border-radius:16px;background:rgba(255,255,255,.035);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+article ol li::before{counter-increment:n;content:counter(n);position:absolute;left:16px;top:15px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;color:#fff;background:var(--gd)}
+article ul li::before{content:"";position:absolute;left:24px;top:26px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+article strong{color:var(--txt)}
+article blockquote{border-left:3px solid #8E7BFF;padding:4px 0 4px 18px;margin:0 0 22px;color:#E4DCEE;font-size:19px}
+.auteur{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:40px 0 28px;padding:26px;border-radius:26px;background:linear-gradient(180deg,#17121F,#0D0914) padding-box,linear-gradient(120deg,#8E7BFF,#C04BD0 55%,#F0587A) border-box;border:1.5px solid transparent}
+.auteur img.portrait{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}
+.auteur .qui{flex:1 1 260px}
+.auteur .qui b{display:block;color:var(--txt);font-size:18px}
+.auteur .qui span{color:var(--mut);font-size:15px;line-height:1.5}
+.auteur .actions{display:flex;flex-wrap:wrap;gap:12px;width:100%}
+.suite{padding:8px 0 72px}
+.suite h3{color:var(--acc);font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+.suite .cartes{padding-bottom:0}
+@media(min-width:900px){.suite .cartes{grid-template-columns:repeat(2,1fr)}}
+footer{border-top:1px solid rgba(255,255,255,.08);padding:20px 0 30px;color:var(--foot);font-size:13px}
+footer .fsig{display:flex;align-items:flex-end;gap:14px;padding-top:6px;padding-bottom:22px}
+footer .fsig img{height:24px;width:auto}
+footer .fsig span{font-weight:700;font-size:19px;letter-spacing:-.028em;line-height:1.25;color:var(--txt)}
+footer .bas{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{color:var(--foot)}
+@media(max-width:599px){.entete{padding:48px 0 32px}.chapo{font-size:19px}article li{padding:14px 14px 14px 52px}article ol li::before{left:12px}}
+.cas{margin:56px 0 0;scroll-margin-top:110px}.cas .tag{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin:0 0 6px}.cas h2{margin-top:0}.cas dl{margin:18px 0 0}.cas dt{font-weight:700;color:var(--txt);margin-top:18px}.cas dd{margin:4px 0 0}
+</style><script src="/assets/consent.js" defer></script>
+</head>
+<body>
+<header class="top"><a href="/" aria-label="fxlegal.fr"><img class="logo" src="/assets/logo/fx-logo.svg" alt="fx."></a><nav id="menu-principal"><div class="pq"><button type="button" aria-expanded="false" aria-controls="pq-liste">Pour qui<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="pq-l" id="pq-liste" data-t="Pour qui"><a href="/">Dirigeants de PME</a><a href="/dsi/">DSI d’ETI</a><a href="/fonds/">Fonds et family offices</a></div></div><a href="/#enjeux">Vos enjeux</a><a href="/#demarrer">Méthode</a><a href="/#travailler">Travailler ensemble</a><a href="/#difference">Parcours</a><a href="/articles/">Articles</a><div class="cta-mob"><a href="/autodiagnostic-ia/?src=articles">Auto-diagnostic IA</a></div></nav><div class="right"><span class="lang"><b>FR</b> · <a href="/en/cases/" hreflang="en" lang="en">EN</a></span><a class="ad-menu" href="/autodiagnostic-ia/?src=articles">Auto-diagnostic IA</a><a class="btn" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" width="18" height="18"><span>Échanger 30 minutes</span></a><button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-principal"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></header><script>(function(){var h=document.querySelector("header.top");if(!h)return;var b=h.querySelector(".burger"),q=h.querySelector(".pq"),qb=q&&q.querySelector("button");function fm(o){h.classList.toggle("ouvert",o);b.setAttribute("aria-expanded",o)}function fq(o){if(!q)return;q.classList.toggle("ouvert",o);qb.setAttribute("aria-expanded",o)}b.addEventListener("click",function(e){e.stopPropagation();fm(!h.classList.contains("ouvert"))});if(qb)qb.addEventListener("click",function(e){e.stopPropagation();fq(!q.classList.contains("ouvert"))});document.addEventListener("click",function(e){if(!h.contains(e.target))fm(false);if(q&&!q.contains(e.target))fq(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape"){fm(false);fq(false)}})})();</script>
+<main class="halo">
+<div class="w etroit entete">
+<p class="eyebrow">Cas</p>
+<h1>Deux cas, racontés en entier</h1>
+<p class="chapo">La situation de départ, ce que j’ai fait, mon rôle, le résultat et ce que j’en retiens. Uniquement des faits, sans chiffre que je ne puisse pas montrer.</p></div>
+<article class="w etroit">
+<section class="cas" id="manitou"><p class="tag">Industrie · Manitou Group · 2012-2021</p><h2>Des devis deux fois plus rapides, pour 1 050 concessionnaires</h2><dl><dt>La situation</dt><dd>Un constructeur de matériel de manutention vend par un réseau de 1&nbsp;050 concessionnaires, avec 500&nbsp;000 références. Chaque devis demande de combiner des options compatibles entre elles. Les règles de compatibilité sont connues de quelques experts et dispersées dans des documents. Les concessionnaires attendent.</dd><dt>Ce que j’ai fait</dt><dd>Un portail de commande, un configurateur de devis et un catalogue produits, branchés sur l’ERP. Le plus long n’a pas été l’écran. C’est d’écrire les règles de compatibilité des options et de les faire valider par ceux qui les connaissaient.</dd><dt>Mon rôle</dt><dd>Côté SI chez Manitou Group de 2012 à 2021&nbsp;: projets SI, puis équipes applications et web, dont 4&nbsp;ans aux USA.</dd><dt>Le résultat</dt><dd>Le temps de création d’un devis divisé par deux.</dd><dt>Ce que j’en retiens</dt><dd>Un outil, IA ou pas, n’accélère les devis qu’une fois le savoir-faire écrit. C’est pour cela que je commence par les experts et une pile d’anciens devis, et que l’outil vient après.</dd></dl></section>
+<section class="cas" id="prospection"><p class="tag">Éditeur SaaS B2B</p><h2>Une prospection tenue par une seule personne, avec l’IA</h2><dl><dt>La situation</dt><dd>Après un départ, le marketing d’un éditeur SaaS B2B n’est plus tenu. Les demandes entrantes sont rares, la prospection dépend de la disponibilité de chacun, et le CRM n’est plus à jour.</dd><dt>Ce que j’ai fait</dt><dd>J’ai repris le marketing et construit une chaîne de prospection avec l’IA&nbsp;: ciblage, séquences de messages, qualification des réponses et mise à jour du CRM sans double saisie. Une personne valide chaque envoi.</dd><dt>Mon rôle</dt><dd>Directeur général adjoint de l’éditeur, j’ai repris le marketing moi-même, conçu la chaîne et fixé les règles de validation.</dd><dt>Le résultat</dt><dd>Des demandes entrantes régulières là où il n’y en avait pas, et une prospection tenue par une seule personne.</dd><dt>Ce que j’en retiens</dt><dd>L’IA a fait gagner du temps parce que les règles étaient posées avant&nbsp;: qui valide, ce qu’on n’envoie jamais, ce qu’on mesure chaque semaine. Ce sont les garde-fous 1, 3 et 6 de ma <a href="/garde-fous/?src=cas">fiche «&nbsp;7 garde-fous avant de mettre l’IA en production&nbsp;»</a>.</dd></dl></section>
+<div class="auteur"><img class="portrait" src="/assets/img/fx-portrait.jpg" alt=""><div class="qui"><b>François-Xavier Le Gal</b><span>Directeur de la transformation IA à temps partagé. 25 ans entre business et tech, à Nantes et à l’international.</span></div>
+<div class="actions"><a class="btn" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="">Échanger 30 minutes</a><a class="btn ghost" href="/garde-fous/?src=cas">Recevoir la fiche 7 garde-fous</a></div></div>
+</article>
+</main>
+<footer><div class="w fsig"><img src="/assets/logo/fx-logo.svg" alt="fx."><span>Votre organisation au niveau de vos ambitions.</span></div><div class="w bas">
+  <span>François-Xavier Le Gal · Nantes · France · International</span>
+  <span><a href="/articles/">Articles</a> · <a href="/articles/flux.xml">RSS</a> · <a href="/mentions/">Mentions légales et données personnelles</a></span>
+</div></footer>
+</body></html>
