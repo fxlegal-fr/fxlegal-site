@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><script src="/assets/langue.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free AI self-assessment · François-Xavier Le Gal</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://fxlegal.fr/en/ai-self-assessment/">
+<link rel="alternate" hreflang="fr" href="https://fxlegal.fr/autodiagnostic-ia/">
+<link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/ai-self-assessment/">
+<link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/autodiagnostic-ia/">
+<meta property="og:url" content="https://fxlegal.fr/en/ai-self-assessment/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free AI self-assessment · François-Xavier Le Gal">
+<meta property="og:description" content="Where can AI pay off in your company? 23 questions, 10 minutes, your score on 6 dimensions right away, and a detailed report reviewed by François-Xavier Le Gal.">
+<meta name="description" content="Where can AI pay off in your company? 23 questions, 10 minutes, your score on 6 dimensions right away, and a detailed report reviewed by François-Xavier Le Gal.">
+<meta name="theme-color" content="#07040B">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/icone-app-180.png">
+<link rel="preload" href="/assets/fonts/Outfit-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face{font-family:"Outfit";src:url(/assets/fonts/Outfit-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Outfit";font-weight:700;src:url(/assets/fonts/Outfit-Bold.ttf) format("truetype");font-display:swap}
+:root{--bg:#07040B;--txt:#F6F2FA;--card-txt:#E4DCEE;--mut:#B9AFC6;--acc:#B8A6FF;--foot:#7A6F88;
+ --g:linear-gradient(90deg,#8A68F0,#C73D76 58%,#AB1F38);--gd:linear-gradient(120deg,#33248F,#5E1A7A 48%,#7E1232)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{min-height:100vh;background:var(--bg);color:var(--txt);font-family:"Outfit",system-ui,sans-serif;font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;position:relative;overflow-x:hidden}
+body::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(700px 560px at 92% 4%,rgba(96,40,190,.30),transparent 62%),radial-gradient(700px 520px at 0% 100%,rgba(84,44,180,.22),transparent 62%)}
+.wrap{position:relative;max-width:880px;margin:0 auto;padding:28px 16px 40px}
+@media(min-width:900px){.wrap{padding:40px 40px 48px}}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:36px}
+header img{height:30px;width:auto;display:block}@media(min-width:900px){header img{height:38px}header{margin-bottom:56px}}
+.lang{font-size:14px;font-weight:700;letter-spacing:.06em;color:var(--foot)}.lang b{color:var(--acc)}.lang a{color:var(--mut);text-decoration:none}
+.label{font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+h1{font-weight:700;letter-spacing:-.028em;line-height:1.06;font-size:clamp(34px,6.6vw,54px);margin:12px 0 18px}
+h2{font-size:clamp(24px,4vw,30px);letter-spacing:-.02em;line-height:1.15;margin:8px 0 18px}
+h3{font-size:19px;letter-spacing:-.01em;margin:0 0 12px}
+.grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:clamp(17px,2.2vw,20px);max-width:36em}
+.inside{list-style:none;margin:28px 0 30px;display:grid;gap:14px}
+.inside li{display:flex;gap:14px;align-items:center;color:var(--card-txt)}
+.ic{width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;background:rgba(150,125,255,.12);border:1px solid rgba(150,125,255,.25)}
+.ic img{width:24px;height:24px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:24px 18px}
+@media(min-width:600px){.card{padding:32px 30px}}
+.btn{display:inline-block;border:0;border-radius:999px;padding:15px 28px;font:inherit;font-weight:700;font-size:18px;color:#fff;background:var(--gd);cursor:pointer;text-decoration:none;text-align:center;transition:filter .15s}
+.btn:hover{filter:brightness(1.12)}.btn[disabled]{opacity:.55;cursor:not-allowed}
+.btn.sec{background:transparent;border:1px solid rgba(255,255,255,.22);color:var(--card-txt)}
+.small{font-size:13.5px;color:var(--foot);margin-top:14px}
+.bar{height:6px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:10px 0 26px}
+.bar i{display:block;height:100%;background:var(--g);transition:width .3s}
+.step{font-size:14px;color:var(--mut)}
+.q{border:0;margin:0 0 26px}
+.q legend{font-weight:700;font-size:18px;line-height:1.35;color:var(--txt);margin-bottom:12px}
+.q legend small{display:block;font-weight:400;font-size:13.5px;color:var(--foot);margin-top:2px}
+.opts{display:grid;gap:8px}
+@media(min-width:700px){.opts.g2{grid-template-columns:1fr 1fr}}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label{display:block;cursor:pointer;padding:11px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.045);font-size:16px;color:var(--card-txt);line-height:1.3;transition:all .15s}
+.opts label:hover{border-color:rgba(150,125,255,.45)}
+.opts input:checked+label{background:rgba(150,125,255,.16);border-color:rgba(150,125,255,.7);color:var(--txt)}
+.opts input:focus-visible+label{outline:2px solid var(--acc);outline-offset:2px}
+.opts .dk+label{border-style:dashed;color:var(--mut);font-size:14.5px}
+.nav{display:flex;gap:12px;justify-content:space-between;align-items:center;margin-top:8px;flex-wrap:wrap}
+.nav .btn{min-width:150px}
+.msg{display:none;margin-top:14px;font-size:15px;border-radius:14px;padding:12px 14px;color:var(--card-txt);border:1px solid rgba(199,61,118,.55);background:rgba(199,61,118,.08)}
+.msg.on{display:block}
+.score{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.score b{font-size:clamp(56px,11vw,84px);line-height:1;letter-spacing:-.03em}
+.score span{font-size:22px;color:var(--mut)}
+.niv{margin:10px 0 0;font-size:20px;font-weight:700}
+.niv+p{color:var(--mut);margin-top:4px;max-width:36em}
+.resgrid{display:grid;gap:22px;margin-top:26px}
+@media(min-width:760px){.resgrid{grid-template-columns:300px 1fr;align-items:center}}
+.radar{width:100%;max-width:300px;margin:0 auto;display:block}
+.axes{list-style:none;display:grid;gap:10px}
+.axes li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;font-size:15px;color:var(--card-txt)}
+.axes li b{font-weight:700;color:var(--txt)}
+.axes .m{grid-column:1/-1;height:6px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.axes .m i{display:block;height:100%;background:var(--g)}
+.prio{counter-reset:p;list-style:none;display:grid;gap:14px}
+.prio li{counter-increment:p;position:relative;padding-left:44px;color:var(--card-txt)}
+.prio li::before{content:counter(p);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;background:rgba(150,125,255,.16);color:var(--acc)}
+.prio li b{display:block;color:var(--txt)}
+.check-list{list-style:disc;padding-left:20px;color:var(--card-txt);font-size:15px;display:grid;gap:4px}
+.note{color:var(--mut);font-size:15.5px;border-left:3px solid rgba(150,125,255,.5);padding-left:14px;margin:6px 0 18px}
+.sec-block{margin-top:22px}
+.row{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.f{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;min-width:0}
+.f label{font-size:14px;color:var(--card-txt)}
+input[type=text],input[type=email]{width:100%;font:inherit;font-size:16px;color:var(--txt);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:12px 14px;outline:none}
+input:focus{border-color:var(--acc);background:rgba(150,125,255,.07)}
+input[aria-invalid=true]{border-color:#C73D76}
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--mut);margin:6px 0 12px;cursor:pointer}
+.chk input{appearance:none;-webkit-appearance:none;flex:none;width:20px;height:20px;margin-top:1px;border-radius:6px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.04);display:grid;place-items:center;cursor:pointer}
+.chk input:checked{background:var(--acc);border-color:var(--acc)}
+.chk input:checked::after{content:"";width:10px;height:6px;border-left:2px solid var(--bg);border-bottom:2px solid var(--bg);transform:translateY(-1px) rotate(-45deg)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.legal{margin-top:16px;font-size:12.5px;line-height:1.5;color:var(--foot)}.legal a{color:var(--mut)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+[hidden]{display:none!important}
+footer{position:relative;max-width:880px;margin:0 auto;padding:18px 16px 28px;color:var(--foot);font-size:13px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;border-top:1px solid rgba(255,255,255,.08)}
+@media(min-width:900px){footer{padding:18px 40px 28px}}
+footer a{color:var(--foot)}
+@media(max-width:520px){.row{grid-template-columns:1fr;gap:0}.nav .btn{flex:1;min-width:0}}
+</style>
+<script src="/assets/consent.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="/en/" aria-label="fxlegal.fr"><img src="/assets/logo/fx-logo.svg" alt="fx."></a>
+    <span class="lang"><a href="/autodiagnostic-ia/" hreflang="fr" lang="fr">FR</a> · <b>EN</b></span>
+  </header>
+  <main id="app" aria-live="polite"></main>
+  <noscript><p class="lead">JavaScript est nécessaire pour ce questionnaire. / JavaScript is required for this questionnaire.</p></noscript>
+</div>
+<footer>
+  <span>François-Xavier Le Gal · Nantes · France · International</span>
+  <span><a href="/en/">fxlegal.fr</a> · <a href="/en/legal/">Legal notice and personal data</a> · Pictos : Solar par 480 Design, CC BY 4.0</span>
+</footer>
+<script>window.AD={"lang": "en", "label": "AI self-assessment · free", "h1": "Where can AI <span class=\"grad\">pay off<\/span> in your company?", "lead": "More sales, higher margins, less wasted time: 23 questions to place your company on the 6 dimensions of my assessment, and see where to start.", "points": [["calendar", "10 minutes, one answer to tick per question"], ["graph-up", "Your score out of 30 and your 3 priorities, right away on screen"], ["document-text", "If you wish, a detailed report, reviewed by me, within 2 business days"]], "start": "Start", "nodata": "Your answers stay in your browser. Nothing is sent unless you ask for the report.", "step": "Step {n} of {t}", "prev": "Back", "next": "Next", "see": "See my result", "need": "Answer every question to continue.", "dk": "I don’t know", "max2": "2 choices at most", "profile_title": "Your company", "profile": [{"id": "fonction", "q": "Your role", "o": ["CEO or owner", "Business lead (sales, operations, finance)", "CIO or head of digital", "Other"]}, {"id": "effectif", "q": "Headcount", "o": ["Under 20", "20 to 50", "50 to 100", "100 to 250", "Over 250"]}, {"id": "secteur", "q": "Sector", "o": ["Manufacturing", "Wholesale and distribution", "B2B services", "Tech and software", "Other"]}, {"id": "priorite", "q": "Your priority for the next 12 months", "o": ["More sales", "Higher margins", "Less wasted time"]}, {"id": "temps", "q": "Where is the most time lost?", "multi": 2, "o": ["Quotes and pricing", "Prospecting and follow-ups", "Orders and sales admin", "After-sales and claims", "Reporting, accounting, closing", "Finding internal information", "Hiring and HR"]}], "paliers": {"usages": ["AI has not entered day-to-day work yet, or only through personal accounts. First step: pick a process that costs you time and try a company-provided assistant on it.", "People use it, each on their own. First step: list these uses and pick two to roll out, each with an owner.", "AI is already in your processes. The challenge: choose the next projects by expected gain, not by appetite."], "donnees": ["Your data is scattered, and AI will do no better than the information it gets. First step: name an owner and clean up the customer file.", "The foundation exists but is incomplete. First step: set three data entry rules and track margin per deal.", "Your data is well kept: it can feed uses that directly affect margins and sales."], "connaissance": ["Your know-how lives mostly in people’s heads. First step: write down the ten answers your teams give most often.", "Part of it is written, but scattered. First step: store procedures and templates in one place, with an update date.", "Your know-how is written and organised: the raw material for a reliable internal assistant."], "outils": ["Your systems don’t talk to each other and teams re-key data. First step: list double entries and ask your vendors what they offer.", "A few connections exist. First step: connect your tools along the path from quote to order.", "Your tools are connected. Next step: make catalogue, prices and order tracking readable by your customers’ AI assistants."], "competences": ["Nobody owns the topic. First step: name an owner in the leadership team and give them time.", "The topic has an owner, but little time and little training. First step: train teams on their own cases, role by role.", "The topic is owned and teams are trained. The challenge: keep the pace and share what works."], "gouvernance": ["No rules and no measurement: risks are invisible, and so are gains. First step: a one-page policy and a first measured gain.", "Rules exist; measurement still needs to be set up. First step: track the gain of two uses every month.", "Rules and measurement are in place: you can scale while staying in control."]}, "niveaux": [["Starting point", "AI has not entered the company yet, or only through personal accounts."], ["Isolated uses", "People use it, but the company does not get a measured gain from it yet."], ["First projects", "Some uses hold up. What is missing is the framework and measurement to scale."], ["Scaling up", "The foundation is there. The challenge becomes choosing projects and managing their running cost."]], "res_label": "Your result", "res_level": "Level", "res_axes": "Your 6 dimensions", "res_prio": "Your 3 priorities", "res_check": "Points to check", "res_check_txt": "You answered “I don’t know” to these questions. They count as 0: the answer may change your score.", "res_note": "A self-assessment is a self-reported snapshot. The full assessment checks on site, quantifies the gains and gives a 90-day plan.", "res_cta": "Book a 30-minute call", "res_restart": "Take it again", "form_title": "Get my detailed report", "form_sub": "Your 6 dimensions with comments, 3 actions for the next 30 days, 3 gain opportunities matched to your priority, and 5 questions to ask your software vendors. Drafted with the help of AI, reviewed by me, sent within 2 business days.", "f_prenom": "First name", "f_nom": "Last name", "f_email": "Work email", "f_societe": "Company", "f_hp": "Leave empty", "f_c1": "I agree that François-Xavier Le Gal may use my answers and these details to send me my report and follow up on it.", "f_c2": "I also want to receive his next publications, at most once a month.", "f_btn": "Get my report", "f_sending": "Sending…", "f_err_fields": "Please fill in first name, last name, email and company.", "f_err_consent": "Tick the first box so I can send you the report.", "f_err_send": "Sending failed. Please try again in a moment, or email me at fx@fxlegal.fr.", "f_err_endpoint": "The form is not connected yet. Email me at fx@fxlegal.fr.", "f_legal": "Your answers and these details are only used to write your report and follow up on your request. The report is prepared with the help of an AI service, then reviewed by me before it is sent. Nothing is sold or shared; kept 3 years at most. To access or delete your data: <a href=\"mailto:fx@fxlegal.fr\">fx@fxlegal.fr<\/a>.", "done_title": "Thank you, {p}.", "done_txt": "I will review your report and send it within 2 business days, from fx@fxlegal.fr. Please check your spam folder too.", "decimal": ".", "axes": {"usages": {"t": "Usage", "q": [["Who uses an AI assistant at work?", ["Nobody that I know of", "A few curious people, each on their own", "One team, regularly", "Several teams, with shared uses"]], ["Is AI already part of one of your processes (quotes, follow-ups, email triage, after-sales)?", ["No", "Being tested", "Yes, one process in production", "Several, each with an owner"]], ["Are the AI tools in use provided by the company?", ["No, free personal accounts", "A few licences", "Licences for the teams concerned", "Tools chosen and set up for our uses"]]], "short": "Usage"}, "donnees": {"t": "Data", "q": [["Your customer, product and price data is:", ["Scattered (spreadsheets, emails, people’s heads)", "In several unconnected systems", "In one main ERP or CRM, partly up to date", "In an up-to-date ERP or CRM, with an owner"]], ["Knowing the margin per customer or per deal takes:", ["Impossible today", "Several days of reworking", "Possible at each closing", "Available at any time"]], ["Who is responsible for data quality (duplicates, incomplete records)?", ["Nobody", "Everyone for their own records", "A contact person, with no dedicated time", "An owner with time and rules"]]], "short": "Data"}, "connaissance": {"t": "Written knowledge", "q": [["Your ways of working (procedures, commercial terms, operating instructions) are:", ["In the heads of long-serving staff", "In a few scattered documents", "Written down for key processes", "Written, up to date, stored in one place"]], ["Finding a contract, a technical sheet or a customer history takes:", ["Often over 30 minutes, or you have to ask", "A few minutes, across several places", "A few minutes, in one place", "A few seconds, with a search"]], ["Do your quotes, contracts and standard replies exist as templates?", ["No", "A few", "For common cases", "A library kept up to date"]]], "short": "Knowledge"}, "outils": {"t": "Tools and connectors", "q": [["Do your systems (CRM, ERP, email, accounting) exchange data?", ["No, we re-key", "Through manual exports", "A few automatic connections", "Most are connected"]], ["Do your main systems offer access for AI (API, connector)?", ["No", "I think so, not checked", "Yes, some", "Yes, and we use it"]], ["Can a customer, or a buyer’s AI assistant, find your catalogue, prices or order status on their own?", ["No", "On request by email", "Partly, through a portal or the website", "Yes, online and up to date"]]], "short": "Tools"}, "competences": {"t": "Skills and ownership", "q": [["Who owns the AI topic in the leadership team?", ["Nobody", "It comes up, with no owner", "A leadership member, on top of everything else", "A named owner, with time and a budget"]], ["Have your teams been trained?", ["No", "Self-taught", "A general awareness session", "Role-based training, on their own cases"]], ["Is time set aside to try things and improve?", ["No", "Marginally", "A few people have time", "Time set aside every week, and a budget"]]], "short": "Skills"}, "gouvernance": {"t": "Governance and measurement", "q": [["Do you have usage rules (approved tools, data not to share)?", ["None", "Verbal guidance", "A written policy", "A policy, provided tools and checks"]], ["Have you measured a gain on at least one use?", ["No", "A feeling, no measurement", "Measured once", "Tracked every month"]], ["Do you know what the GDPR and the EU AI Act require for your uses?", ["No", "Vaguely", "Reviewed for some uses", "Uses listed and classified"]]], "short": "Governance"}}, "axesOrder": ["usages", "donnees", "connaissance", "outils", "competences", "gouvernance"], "endpoint": "https://script.google.com/macros/s/AKfycbwdddYYDbGJyHZjcldpZf21HN1JpkNsdoru0yGUDDjxxl5FdFuUmSDpTWBEpRS5LJSJ2w/exec", "resa": "https://calendar.app.google/ik41pcP1CtoXp9d7A"};</script>
+<script>
+(function(){
+var T=window.AD,AX=T.axesOrder,S=[{k:'intro'},{k:'profil'}].concat(AX.map(function(a){return{k:'axe',a:a}})).concat([{k:'res'}]);
+var ans={},cur=0,t0=Date.now(),app=document.getElementById('app');
+var src=(new URLSearchParams(location.search).get('src')||'direct').slice(0,40).replace(/[^\w-]/g,'');
+function ga(e,o){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},o||{}))}catch(x){}}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function num(x){return String(x).replace('.',T.decimal)}
+function radio(name,opts,multi,dk,g2){
+  var h='<div class="opts'+(g2?' g2':'')+'">';
+  opts.forEach(function(o,i){var id=name+'-'+i,ch=multi?((ans[name]||[]).indexOf(i)>=0):ans[name]===i;
+    h+='<input type="'+(multi?'checkbox':'radio')+'" name="'+name+'" id="'+id+'" value="'+i+'"'+(ch?' checked':'')+'><label for="'+id+'">'+esc(o)+'</label>'});
+  if(dk){var id2=name+'-dk';h+='<input class="dk" type="radio" name="'+name+'" id="'+id2+'" value="-1"'+(ans[name]===-1?' checked':'')+'><label for="'+id2+'">'+esc(T.dk)+'</label>'}
+  return h+'</div>';
+}
+function nav(last){
+  return '<div class="msg" id="msg" role="alert"></div><div class="nav"><button type="button" class="btn sec" id="prev">'+esc(T.prev)+'</button><button type="button" class="btn" id="next">'+esc(last?T.see:T.next)+'</button></div>';
+}
+function head(n){var tot=S.length-2;return '<p class="step">'+esc(T.step.replace('{n}',n).replace('{t}',tot))+'</p><div class="bar"><i style="width:'+(100*n/tot)+'%"></i></div>'}
+function names(){var s=S[cur];if(s.k==='profil')return T.profile.map(function(p){return p.id});if(s.k==='axe')return [0,1,2].map(function(i){return s.a+i});return []}
+function complete(){return names().every(function(n){var v=ans[n];return Array.isArray(v)?v.length>0:v!==undefined})}
+function render(){
+  var s=S[cur],h='';window.scrollTo(0,0);
+  if(s.k==='intro'){
+    h='<p class="label">'+esc(T.label)+'</p><h1>'+T.h1+'</h1><p class="lead">'+esc(T.lead)+'</p><ul class="inside">'+T.points.map(function(p){return '<li><span class="ic"><img src="/assets/pictos/'+p[0]+'.svg" alt=""></span>'+esc(p[1])+'</li>'}).join('')+'</ul><button type="button" class="btn" id="go">'+esc(T.start)+'</button><p class="small">'+esc(T.nodata)+'</p>';
+  }else if(s.k==='profil'){
+    h='<div class="card">'+head(1)+'<h2>'+esc(T.profile_title)+'</h2>';
+    T.profile.forEach(function(p){h+='<fieldset class="q"><legend>'+esc(p.q)+(p.multi?'<small>'+esc(T.max2)+'</small>':'')+'</legend>'+radio(p.id,p.o,!!p.multi,false,p.o.length>3)+'</fieldset>'});
+    h+=nav(false)+'</div>';
+  }else if(s.k==='axe'){
+    var A=T.axes[s.a];h='<div class="card">'+head(cur)+'<h2>'+esc(A.t)+'</h2>';
+    A.q.forEach(function(q,i){h+='<fieldset class="q"><legend>'+esc(q[0])+'</legend>'+radio(s.a+i,q[1],false,true,true)+'</fieldset>'});
+    h+=nav(cur===S.length-2)+'</div>';
+  }else{h=result()}
+  app.innerHTML=h;bind();
+  var f=app.querySelector('h1,h2');if(f&&cur>0){f.setAttribute('tabindex','-1');f.focus({preventScroll:true})}
+}
+function bind(){
+  var go=document.getElementById('go');if(go)go.onclick=function(){cur=1;ga('autodiag_debut');render()};
+  app.querySelectorAll('.opts input').forEach(function(inp){inp.onchange=function(){
+    var n=inp.name,v=+inp.value;
+    if(inp.type==='checkbox'){var a=ans[n]||[];if(inp.checked){a.push(v);if(a.length>2){var o=a.shift();var x=document.getElementById(n+'-'+o);if(x)x.checked=false}}else a=a.filter(function(y){return y!==v});ans[n]=a}
+    else ans[n]=v;
+    var m=document.getElementById('msg');if(m)m.className='msg';
+  }});
+  var p=document.getElementById('prev'),n=document.getElementById('next');
+  if(p)p.onclick=function(){cur--;render()};
+  if(n)n.onclick=function(){if(!complete()){var m=document.getElementById('msg');m.textContent=T.need;m.className='msg on';return}cur++;if(S[cur].k==='res')ga('autodiag_fin',{autodiag_tranche:niveau(scores().total)});render()};
+  var r=document.getElementById('restart');if(r)r.onclick=function(){ans={};cur=1;render()};
+  var f=document.getElementById('f');if(f)f.onsubmit=envoyer;
+  var c=document.getElementById('cta');if(c)c.onclick=function(){ga('autodiag_rdv')};
+}
+function scores(){
+  var o={axes:{},total:0,dk:[]};
+  AX.forEach(function(a){var s=0;[0,1,2].forEach(function(i){var v=ans[a+i];if(v>0)s+=v;if(v===-1)o.dk.push(T.axes[a].q[i][0])});var x=Math.round(s/9*5*2)/2;o.axes[a]=x;o.total+=x});
+  return o;
+}
+function niveau(t){return t<=7.5?0:t<=15?1:t<=22.5?2:3}
+function palier(x){return x<2?0:x<=3.5?1:2}
+function priorites(sc){
+  var pref={0:'outils',1:'donnees',2:'connaissance'}[ans.priorite];
+  return AX.slice().sort(function(a,b){var d=sc.axes[a]-sc.axes[b];if(d)return d;if(a===pref)return -1;if(b===pref)return 1;return AX.indexOf(a)-AX.indexOf(b)}).slice(0,3);
+}
+function radar(sc){
+  var c=150,R=105,n=AX.length,pt=function(i,r){var a=-Math.PI/2+i*2*Math.PI/n;return [c+r*Math.cos(a),c+r*Math.sin(a)]};
+  var g='';[1,2,3,4,5].forEach(function(k){g+='<polygon points="'+AX.map(function(_,i){return pt(i,R*k/5).join(',')}).join(' ')+'" fill="none" stroke="rgba(255,255,255,'+(k===5?.22:.09)+')"/>'});
+  AX.forEach(function(_,i){var p=pt(i,R);g+='<line x1="'+c+'" y1="'+c+'" x2="'+p[0]+'" y2="'+p[1]+'" stroke="rgba(255,255,255,.09)"/>'});
+  var poly=AX.map(function(a,i){return pt(i,R*sc.axes[a]/5).join(',')}).join(' ');
+  var lab='';AX.forEach(function(a,i){var p=pt(i,R+26),anc=Math.abs(p[0]-c)<4?'middle':(p[0]>c?'start':'end');lab+='<text x="'+p[0]+'" y="'+(p[1]+4)+'" text-anchor="'+anc+'" font-size="12" fill="#B9AFC6">'+esc(T.axes[a].short)+'</text>'});
+  return '<svg class="radar" viewBox="-40 0 380 300" role="img" aria-label="'+esc(T.res_axes)+'"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#8A68F0"/><stop offset="1" stop-color="#C73D76"/></linearGradient></defs>'+g+'<polygon points="'+poly+'" fill="rgba(138,104,240,.28)" stroke="url(#rg)" stroke-width="2.5"/>'+lab+'</svg>';
+}
+function result(){
+  var sc=scores(),nv=niveau(sc.total),pr=priorites(sc);
+  var h='<div class="card"><p class="label">'+esc(T.res_label)+'</p><div class="score"><b>'+num(sc.total)+'</b><span>/ 30</span></div><p class="niv">'+esc(T.res_level)+' : '+esc(T.niveaux[nv][0])+'</p><p>'+esc(T.niveaux[nv][1])+'</p>';
+  h+='<div class="resgrid">'+radar(sc)+'<div><h3>'+esc(T.res_axes)+'</h3><ul class="axes">'+AX.map(function(a){return '<li><span>'+esc(T.axes[a].t)+'</span><b>'+num(sc.axes[a])+' / 5</b><span class="m"><i style="width:'+(sc.axes[a]*20)+'%"></i></span></li>'}).join('')+'</ul></div></div>';
+  h+='<div class="sec-block"><h3>'+esc(T.res_prio)+'</h3><ol class="prio">'+pr.map(function(a){return '<li><b>'+esc(T.axes[a].t)+'</b>'+esc(T.paliers[a][palier(sc.axes[a])])+'</li>'}).join('')+'</ol></div>';
+  if(sc.dk.length)h+='<div class="sec-block"><h3>'+esc(T.res_check)+'</h3><p class="small" style="margin:0 0 8px">'+esc(T.res_check_txt)+'</p><ul class="check-list">'+sc.dk.map(function(q){return '<li>'+esc(q)+'</li>'}).join('')+'</ul></div>';
+  h+='<div class="sec-block"><p class="note">'+esc(T.res_note)+'</p><div class="actions"><a class="btn" id="cta" href="'+T.resa+'" target="_blank" rel="noopener">'+esc(T.res_cta)+'</a><button type="button" class="btn sec" id="restart">'+esc(T.res_restart)+'</button></div></div></div>';
+  h+='<div class="card" style="margin-top:22px" aria-live="polite"><form id="f" novalidate><h2>'+esc(T.form_title)+'</h2><p class="small" style="margin:-6px 0 20px;font-size:15px;color:var(--mut)">'+esc(T.form_sub)+'</p>'
+   +'<div class="row"><div class="f"><label for="prenom">'+esc(T.f_prenom)+'</label><input type="text" id="prenom" autocomplete="given-name" maxlength="80"></div><div class="f"><label for="nom">'+esc(T.f_nom)+'</label><input type="text" id="nom" autocomplete="family-name" maxlength="80"></div></div>'
+   +'<div class="f"><label for="email">'+esc(T.f_email)+'</label><input type="email" id="email" autocomplete="email" inputmode="email" maxlength="160"></div>'
+   +'<div class="f"><label for="societe">'+esc(T.f_societe)+'</label><input type="text" id="societe" autocomplete="organization" maxlength="120"></div>'
+   +'<div class="hp" aria-hidden="true"><label for="site_web">'+esc(T.f_hp)+'</label><input type="text" id="site_web" tabindex="-1" autocomplete="off"></div>'
+   +'<label class="chk"><input type="checkbox" id="c1"><span>'+esc(T.f_c1)+'</span></label><label class="chk"><input type="checkbox" id="c2"><span>'+esc(T.f_c2)+'</span></label>'
+   +'<button type="submit" class="btn" id="btn" style="width:100%;margin-top:8px">'+esc(T.f_btn)+'</button><div class="msg" id="fmsg" role="alert"></div><p class="legal">'+T.f_legal+'</p></form>'
+   +'<div id="done" hidden><span class="ic" style="margin-bottom:16px"><img src="/assets/pictos/letter.svg" alt=""></span><h2 id="dt"></h2><p style="color:var(--mut)">'+esc(T.done_txt)+'</p></div></div>';
+  return h;
+}
+function envoyer(ev){
+  ev.preventDefault();var g=function(id){return (document.getElementById(id).value||'').trim()},m=document.getElementById('fmsg'),b=document.getElementById('btn');
+  var err=function(t){m.textContent=t;m.className='msg on'};m.className='msg';
+  var bad=['prenom','nom','email','societe'].filter(function(id){var ok=!!g(id)&&(id!=='email'||/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(g(id)));document.getElementById(id).setAttribute('aria-invalid',ok?'false':'true');return !ok});
+  if(bad.length){err(T.f_err_fields);document.getElementById(bad[0]).focus();return}
+  if(!document.getElementById('c1').checked){err(T.f_err_consent);return}
+  if(!/^https:\/\/script\.google\.com\//.test(T.endpoint||'')){err(T.f_err_endpoint);return}
+  var sc=scores(),nv=niveau(sc.total),pr=priorites(sc),prof={};
+  T.profile.forEach(function(p){var v=ans[p.id];prof[p.id]=Array.isArray(v)?v.map(function(i){return p.o[i]}).join(' ; '):p.o[v]});
+  var rep=[];AX.forEach(function(a){T.axes[a].q.forEach(function(q,i){var v=ans[a+i];rep.push({axe:T.axes[a].t,q:q[0],r:v===-1?T.dk:q[1][v],note:v>0?v:0})})});
+  var data={action:'autodiag',prenom:g('prenom'),nom:g('nom'),email:g('email'),societe:g('societe'),consent_envoi:true,consent_nouvelles:document.getElementById('c2').checked,
+    lang:T.lang,source:src,site_web:g('site_web'),duree_ms:Date.now()-t0,profil:prof,
+    axes:AX.map(function(a){return{axe:T.axes[a].t,score:sc.axes[a]}}),total:sc.total,niveau:T.niveaux[nv][0],priorites:pr.map(function(a){return T.axes[a].t}),reponses:rep};
+  b.disabled=true;b.textContent=T.f_sending;
+  fetch(T.endpoint,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)})
+   .then(function(r){return r.json()}).then(function(r){if(!r||!r.ok)throw 0;
+     document.getElementById('dt').textContent=T.done_title.replace('{p}',data.prenom);
+     document.getElementById('f').hidden=true;document.getElementById('done').hidden=false;ga('autodiag_email')})
+   .catch(function(){b.disabled=false;b.textContent=T.f_btn;err(T.f_err_send)});
+}
+render();
+})();
+</script>
+</body>
+</html>
