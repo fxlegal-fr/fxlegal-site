@@ -38,7 +38,41 @@ a{color:var(--acc)}
 .top .btn{padding:9px 16px;font-size:14.5px}
 .top .btn span{display:none}
 @media(min-width:600px){.top .btn span{display:inline}}
-@media(min-width:960px){.top nav{display:flex}}
+@media(min-width:1280px){.top nav{display:flex}}
+/* 04/12 : menu aligné sur l'accueil (« Pour qui », auto-diagnostic, burger) */
+.top{max-width:1380px}
+.top nav{align-items:center;gap:0}
+.top nav a,.top .pq>button{padding:9px 11px;border-radius:10px}
+.top .pq{position:relative}
+.top .pq>button{display:inline-flex;align-items:center;gap:6px;font:inherit;color:var(--mut);background:none;border:0;cursor:pointer;white-space:nowrap}
+.top .pq>button svg{width:15px;height:15px;transition:transform .2s}
+.top .pq.ouvert>button svg{transform:rotate(180deg)}
+.top .pq>button:hover,.top .pq.ouvert>button{color:var(--txt);background:rgba(184,166,255,.14)}
+.top .pq-l{display:none;position:absolute;left:0;top:calc(100% + 8px);z-index:70;min-width:250px;flex-direction:column;gap:2px;padding:8px;background:#120C1A;border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.top .pq.ouvert .pq-l{display:flex}
+.top .pq-l a{color:var(--txt)!important}
+.top .ad-menu{display:none;align-items:center;padding:8px 15px;font-size:14.5px;font-weight:700;border-radius:999px;border:1px solid rgba(184,166,255,.55);color:var(--txt);text-decoration:none;white-space:nowrap}
+.top .ad-menu:hover{background:rgba(184,166,255,.14)}
+.top .burger{display:none}
+.top nav .cta-mob{display:none}
+@media(min-width:900px){.top .ad-menu{display:inline-flex}}
+@media(max-width:1279px){
+.top .right{margin-left:auto;gap:12px}
+.top .burger{display:inline-grid;place-items:center;width:42px;height:42px;flex:none;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:none;color:var(--txt);cursor:pointer;padding:0}
+.top .burger svg{width:22px;height:22px}
+.top .burger .x{display:none}.top.ouvert .burger .x{display:block}.top.ouvert .burger .b{display:none}
+.top.ouvert nav{display:flex;flex-direction:column;align-items:stretch;gap:2px;position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:60;padding:8px;background:#120C1A;border:1px solid rgba(255,255,255,.14);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.5);font-size:17px;max-height:calc(100vh - 110px);overflow:auto}
+.top.ouvert nav a{padding:14px 16px;color:var(--txt)}
+.top .pq>button{display:none}
+.top .pq-l{display:flex;position:static;min-width:0;padding:0 0 6px;margin-bottom:4px;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.1);border-radius:0;box-shadow:none}
+.top .pq-l::before{content:attr(data-t);font-family:"DM Mono",monospace;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--foot);padding:10px 16px 4px}
+.top.ouvert nav .pq-l a{padding:12px 16px}
+}
+@media(min-width:900px) and (max-width:1279px){.top.ouvert nav{left:auto;width:380px}}
+@media(max-width:899px){
+.top nav .cta-mob{display:flex;flex-direction:column;gap:10px;padding:12px 8px 6px;margin-top:4px;border-top:1px solid rgba(255,255,255,.1)}
+.top.ouvert nav .cta-mob a{display:flex;justify-content:center;align-items:center;gap:9px;padding:14px 16px;border-radius:999px;font-weight:700;font-size:16px;border:1px solid rgba(184,166,255,.55)}
+}
 .halo{position:relative}
 .halo::before{content:"";position:absolute;left:50%;top:0;width:100%;max-width:900px;height:460px;transform:translate(-50%,-30%);background:radial-gradient(closest-side,rgba(142,123,255,.20),rgba(192,75,208,.08) 55%,transparent);pointer-events:none;z-index:-1}
 .entete{padding:72px 0 44px}
@@ -95,7 +129,7 @@ footer a{color:var(--foot)}
 </style><script src="/assets/consent.js" defer></script>
 </head>
 <body>
-<header class="top"><a href="/" aria-label="fxlegal.fr"><img class="logo" src="/assets/logo/fx-logo.svg" alt="fx."></a><nav><a href="/#enjeux">Vos enjeux</a><a href="/#demarrer">Méthode</a><a href="/#travailler">Travailler ensemble</a><a href="/#difference">Parcours</a><a class="on" href="/articles/">Articles</a></nav><div class="right"><span class="lang"><b>FR</b> · <a href="/en/notes/quotes-ai-know-how/" hreflang="en" lang="en">EN</a></span><a class="btn" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" width="18" height="18"><span>Échanger 30 minutes</span></a></div></header>
+<header class="top"><a href="/" aria-label="fxlegal.fr"><img class="logo" src="/assets/logo/fx-logo.svg" alt="fx."></a><nav id="menu-principal"><div class="pq"><button type="button" aria-expanded="false" aria-controls="pq-liste">Pour qui<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="pq-l" id="pq-liste" data-t="Pour qui"><a href="/">Dirigeants de PME</a><a href="/dsi/">DSI d’ETI</a><a href="/fonds/">Fonds et family offices</a></div></div><a href="/#enjeux">Vos enjeux</a><a href="/#demarrer">Méthode</a><a href="/#travailler">Travailler ensemble</a><a href="/#difference">Parcours</a><a class="on" href="/articles/">Articles</a><div class="cta-mob"><a href="/autodiagnostic-ia/?src=articles">Auto-diagnostic IA</a></div></nav><div class="right"><span class="lang"><b>FR</b> · <a href="/en/notes/quotes-ai-know-how/" hreflang="en" lang="en">EN</a></span><a class="ad-menu" href="/autodiagnostic-ia/?src=articles">Auto-diagnostic IA</a><a class="btn" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" width="18" height="18"><span>Échanger 30 minutes</span></a><button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-principal"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></header><script>(function(){var h=document.querySelector("header.top");if(!h)return;var b=h.querySelector(".burger"),q=h.querySelector(".pq"),qb=q&&q.querySelector("button");function fm(o){h.classList.toggle("ouvert",o);b.setAttribute("aria-expanded",o)}function fq(o){if(!q)return;q.classList.toggle("ouvert",o);qb.setAttribute("aria-expanded",o)}b.addEventListener("click",function(e){e.stopPropagation();fm(!h.classList.contains("ouvert"))});if(qb)qb.addEventListener("click",function(e){e.stopPropagation();fq(!q.classList.contains("ouvert"))});document.addEventListener("click",function(e){if(!h.contains(e.target))fm(false);if(q&&!q.contains(e.target))fq(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape"){fm(false);fq(false)}})})();</script>
 <main class="halo">
 <div class="w"><img class="bandeau" src="/assets/billets/devis-ia-savoir-faire.jpg" alt="" width="1440" height="560"></div>
 <div class="w etroit entete">
