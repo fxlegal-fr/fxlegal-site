@@ -671,14 +671,66 @@ html{scroll-padding-top:84px}
 .top.ouvert nav.mp a:active,.top.ouvert nav.mp a:focus-visible{background:rgba(184,166,255,.14)}
 }
 </style>
+<style id="menu-pour-qui">
+/* 04/12 : entrée « Pour qui » et bouton auto-diagnostic */
+.top .pq{position:relative}
+.top .pq>button{display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:500;color:var(--txt);background:none;border:0;cursor:pointer;padding:10px 14px;border-radius:10px;white-space:nowrap}
+.top .pq>button svg{width:15px;height:15px;transition:transform .2s}
+.top .pq.ouvert>button svg{transform:rotate(180deg)}
+.top .pq>button:hover,.top .pq>button:focus-visible,.top .pq.ouvert>button{background:rgba(184,166,255,.14);color:#fff}
+.top .pq-l{display:none;position:absolute;left:0;top:calc(100% + 8px);z-index:70;min-width:250px;flex-direction:column;gap:2px;padding:8px;background:#120C1A;border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.top .pq.ouvert .pq-l{display:flex}
+.top nav.mp .pq-l a{padding:11px 14px!important;border-radius:10px;font-size:15px}
+.top nav.mp .pq-l a[aria-current]{color:var(--acc)}
+.top nav.mp .pq-l a[aria-current]::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--acc);margin-right:9px;vertical-align:2px}
+.top .ad-menu{display:none;align-items:center;padding:10px 15px;font-size:14.5px;font-weight:700;border-radius:999px;border:1px solid rgba(184,166,255,.55);color:var(--txt);text-decoration:none;white-space:nowrap;transition:background .15s}
+.top .ad-menu:hover,.top .ad-menu:focus-visible{background:rgba(184,166,255,.14)}
+.top .ad-menu img{display:none}
+.top nav.mp .cta-mob{display:none}
+@media(min-width:1280px){
+.top{max-width:1380px;gap:14px!important;padding-left:28px!important;padding-right:28px!important}
+.top nav.mp{gap:0!important;font-size:15px!important}
+.top nav.mp a,.top .pq>button{padding:9px 10px!important}
+.top .right{gap:8px!important}
+.top .offre{padding:9px 10px!important;font-size:15px!important}
+.top .ad-menu{display:inline-flex}
+.top .ad-menu:hover,.top .ad-menu:focus-visible{background:rgba(184,166,255,.14)}
+.top .ad-menu img{display:none}
+.top .rdv-menu{padding:10px 16px!important;font-size:14.5px!important}
+.top .rdv-menu img{display:none}}
+@media(min-width:1500px){.top nav.mp a,.top .pq>button{padding:9px 13px!important}.top .right{gap:12px!important}.top .rdv-menu img{display:block}}
+/* sous 1280 px : le menu passe dans le burger (8 éléments ne tiennent plus sur une ligne) */
+@media(max-width:1279px){
+.top{position:relative;justify-content:space-between!important}
+.top nav.mp{display:none}
+.top .right{margin-left:auto;gap:12px}
+.top .burger{display:inline-grid!important;place-items:center;width:44px;height:44px;flex:none;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:none;color:var(--txt);cursor:pointer;padding:0}
+.top .burger svg{width:22px;height:22px}
+.top .burger .x{display:none}.top.ouvert .burger .x{display:block}.top.ouvert .burger .b{display:none}
+.top.ouvert nav.mp{display:flex;flex-direction:column;gap:2px;position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:60;padding:8px;background:#120C1A;border:1px solid rgba(255,255,255,.14);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.5);font-size:17px;color:var(--txt);max-height:calc(100vh - 110px);overflow:auto}
+.top.ouvert nav.mp a{padding:14px 16px;border-radius:12px;font-weight:500;color:var(--txt)}
+.top.ouvert nav.mp a:active,.top.ouvert nav.mp a:focus-visible{background:rgba(184,166,255,.14)}
+.top .pq>button{display:none}
+.top .pq-l{display:flex!important;position:static;min-width:0;padding:0 0 6px;margin-bottom:4px;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.1);border-radius:0;box-shadow:none}
+.top .pq-l::before{content:attr(data-t);font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--foot,#8F859C);padding:10px 16px 4px}
+.top.ouvert nav.mp .pq-l a{font-size:17px;padding:12px 16px!important}
+.top nav.mp .cta-mob{display:flex;flex-direction:column;gap:10px;padding:12px 8px 6px;margin-top:4px;border-top:1px solid rgba(255,255,255,.1)}
+.top.ouvert nav.mp .cta-mob a{display:flex;justify-content:center;align-items:center;gap:9px;padding:14px 16px;border-radius:999px;font-weight:700;font-size:16px;text-align:center}
+.top.ouvert nav.mp .cta-mob a.ad{border:1px solid rgba(184,166,255,.55)}
+.top.ouvert nav.mp .cta-mob a.rdv{background:linear-gradient(120deg,#33248F,#5E1A7A 48%,#7E1232);color:#fff}
+.top nav.mp .cta-mob img{width:18px;height:18px}
+.top nav.mp .cta-mob a.rdv img{filter:brightness(0) invert(1)}
+}
+@media(min-width:900px) and (max-width:1279px){.top .rdv-menu{display:inline-flex}.top .ad-menu{display:inline-flex}.top nav.mp .cta-mob{display:none!important}.top.ouvert nav.mp{left:auto;width:380px}}
+</style>
 </head>
 <body>
 
 <header class="w top">
   <a href="/" aria-label="Accueil"><img src="/assets/logo/fx-logo.svg" alt="fx."></a>
-  <nav class="mp" id="menu-principal"><a href="#enjeux">Vos enjeux</a><a href="#apport">Pour la DSI</a><a href="#demarrer">Travailler ensemble</a><a href="#difference">Parcours</a></nav>
-  <div class="right"><span class="lang"><b>FR</b> · <a href="/en/cio/" hreflang="en" lang="en">EN</a></span><a class="btn ghost offre" href="/offre/?src=dsi">Recevoir l’offre</a><a class="btn main rdv-menu" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" width="18" height="18">Échanger 30 minutes</a><button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-principal"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-</header><script>(function(){var h=document.querySelector("header.top"),b=h&&h.querySelector(".burger");if(!b)return;b.addEventListener("click",function(){var o=h.classList.toggle("ouvert");b.setAttribute("aria-expanded",o)});h.querySelectorAll("nav.mp a").forEach(function(a){a.addEventListener("click",function(){h.classList.remove("ouvert");b.setAttribute("aria-expanded","false")})});document.addEventListener("click",function(e){if(!h.contains(e.target)){h.classList.remove("ouvert");b.setAttribute("aria-expanded","false")}})})();</script>
+  <nav class="mp" id="menu-principal"><div class="pq"><button type="button" aria-expanded="false" aria-controls="pq-liste">Pour qui<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="pq-l" id="pq-liste" data-t="Pour qui"><a href="/">Dirigeants de PME</a><a href="/dsi/" aria-current="page">DSI d’ETI</a><a href="/fonds/">Fonds et family offices</a></div></div><a href="#enjeux">Vos enjeux</a><a href="#apport">Pour la DSI</a><a href="#demarrer">Travailler ensemble</a><a href="#difference">Parcours</a><div class="cta-mob"><a class="ad" href="/autodiagnostic-ia/?src=menu"><img src="/assets/pictos/graph-up.svg" alt="" width="18" height="18">Auto-diagnostic IA</a><a class="rdv" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" width="18" height="18">Échanger 30 minutes</a></div></nav>
+  <div class="right"><span class="lang"><b>FR</b> · <a href="/en/cio/" hreflang="en" lang="en">EN</a></span><a class="btn ghost offre" href="/offre/?src=dsi">Recevoir l’offre</a><a class="ad-menu" href="/autodiagnostic-ia/?src=menu"><img src="/assets/pictos/graph-up.svg" alt="" width="18" height="18">Auto-diagnostic IA</a><a class="btn main rdv-menu" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" width="18" height="18">Échanger 30 minutes</a><button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-principal"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+</header><script>(function(){var h=document.querySelector("header.top"),b=h&&h.querySelector(".burger");if(!b)return;b.addEventListener("click",function(){var o=h.classList.toggle("ouvert");b.setAttribute("aria-expanded",o)});h.querySelectorAll("nav.mp a").forEach(function(a){a.addEventListener("click",function(){h.classList.remove("ouvert");b.setAttribute("aria-expanded","false")})});document.addEventListener("click",function(e){if(!h.contains(e.target)){h.classList.remove("ouvert");b.setAttribute("aria-expanded","false")}})})();</script><script id="menu-pour-qui-js">(function(){var q=document.querySelector("header.top .pq");if(!q)return;var b=q.querySelector("button");function f(o){q.classList.toggle("ouvert",o);b.setAttribute("aria-expanded",o)}b.addEventListener("click",function(e){e.stopPropagation();f(!q.classList.contains("ouvert"))});document.addEventListener("click",function(e){if(!q.contains(e.target))f(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&q.classList.contains("ouvert")){f(false);b.focus()}})})();</script>
 
 <main>
 <div class="w hero">
