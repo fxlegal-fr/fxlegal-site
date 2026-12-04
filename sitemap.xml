@@ -49,6 +49,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/offre/"/>
   </url>
   <url>
+    <loc>https://fxlegal.fr/autodiagnostic-ia/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/autodiagnostic-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/ai-self-assessment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/autodiagnostic-ia/"/>
+  </url>
+  <url>
+    <loc>https://fxlegal.fr/en/ai-self-assessment/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/autodiagnostic-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/ai-self-assessment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/autodiagnostic-ia/"/>
+  </url>
+  <url>
     <loc>https://fxlegal.fr/mentions/</loc>
     <lastmod>2026-11-27</lastmod>
     <priority>0.3</priority>
