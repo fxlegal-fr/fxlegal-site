@@ -178,4 +178,36 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/cio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/dsi/"/>
   </url>
+  <url>
+    <loc>https://fxlegal.fr/cas/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/cas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/cas/"/>
+  </url>
+  <url>
+    <loc>https://fxlegal.fr/en/cases/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/cas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/cas/"/>
+  </url>
+  <url>
+    <loc>https://fxlegal.fr/garde-fous/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/garde-fous/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/guardrails/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/garde-fous/"/>
+  </url>
+  <url>
+    <loc>https://fxlegal.fr/en/guardrails/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fxlegal.fr/garde-fous/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/guardrails/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/garde-fous/"/>
+  </url>
 </urlset>
