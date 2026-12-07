@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My order desk spends its days retyping orders · François-Xavier Le Gal</title>
+<!--seo--><link rel="canonical" href="https://fxlegal.fr/en/notes/sales-admin-order-entry-ai/">
+<link rel="alternate" hreflang="fr" href="https://fxlegal.fr/articles/adv-saisie-commandes-ia/">
+<link rel="alternate" hreflang="en" href="https://fxlegal.fr/en/notes/sales-admin-order-entry-ai/">
+<link rel="alternate" hreflang="x-default" href="https://fxlegal.fr/articles/adv-saisie-commandes-ia/">
+<meta property="og:url" content="https://fxlegal.fr/en/notes/sales-admin-order-entry-ai/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="My order desk spends its days retyping orders · François-Xavier Le Gal">
+<meta property="og:description" content="In many distribution and manufacturing SMEs, the order desk retypes orders received by email and PDF every day. AI can read them now. Before plugging it in, you need to know where orders come in and who handles the exceptions.">
+<meta property="og:image" content="https://fxlegal.fr/assets/billets/sales-admin-order-entry-ai-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="en_GB"><!--/seo-->
+<meta name="description" content="In many distribution and manufacturing SMEs, the order desk retypes orders received by email and PDF every day. AI can read them now. Before plugging it in, you need to know where orders come in and who handles the exceptions."><meta name="theme-color" content="#07040B">
+<link rel="icon" href="/favicon.ico">
+<link rel="alternate" type="application/rss+xml" title="Notes · François-Xavier Le Gal" href="/en/notes/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "My order desk spends its days retyping orders", "description": "In many distribution and manufacturing SMEs, the order desk retypes orders received by email and PDF every day. AI can read them now. Before plugging it in, you need to know where orders come in and who handles the exceptions.", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "inLanguage": "en", "mainEntityOfPage": "https://fxlegal.fr/en/notes/sales-admin-order-entry-ai/", "image": "https://fxlegal.fr/assets/billets/sales-admin-order-entry-ai-og.jpg", "author": {"@type": "Person", "@id": "https://fxlegal.fr/#fx", "name": "François-Xavier Le Gal", "url": "https://fxlegal.fr/"}, "publisher": {"@type": "Person", "@id": "https://fxlegal.fr/#fx", "name": "François-Xavier Le Gal", "url": "https://fxlegal.fr/"}}</script>
+<style>
+@font-face{font-family:"Outfit";src:url(/assets/fonts/Outfit-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Outfit";font-weight:700;src:url(/assets/fonts/Outfit-Bold.ttf) format("truetype");font-display:swap}
+:root{--txt:#F6F2FA;--mut:#B9AFC6;--acc:#B8A6FF;--foot:#7A6F88;--g:linear-gradient(90deg,#8A68F0,#C73D76 58%,#AB1F38);--gd:linear-gradient(120deg,#33248F,#5E1A7A 48%,#7E1232)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#07040B;color:#E4DCEE;font-family:"Outfit",system-ui,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
+a{color:var(--acc)}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+.etroit{max-width:720px}
+.top{position:sticky;top:8px;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;width:calc(100% - 20px);max-width:1120px;margin:10px auto 0;padding:12px 18px;background:#07040B;border-radius:16px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.top img.logo{height:32px;width:auto;display:block}
+.top nav{display:none;gap:26px;font-size:15px}
+.top nav a{color:var(--mut);text-decoration:none}.top nav a:hover,.top nav a.on{color:var(--txt)}
+.top nav a.on{font-weight:700}
+.top .right{display:flex;align-items:center;gap:16px;font-size:14px}
+.top .lang{color:var(--mut)}.top .lang b{color:var(--acc)}.top .lang a{color:var(--mut);text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:13px 22px;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap;color:#fff;background:var(--gd);transition:filter .15s}
+.btn:hover{filter:brightness(1.15)}.btn img{width:20px;height:20px}
+.btn.ghost{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.18);color:var(--txt)}
+.top .btn{padding:9px 16px;font-size:14.5px}
+.top .btn span{display:none}
+@media(min-width:600px){.top .btn span{display:inline}}
+@media(min-width:1280px){.top nav{display:flex}}
+/* 04/12 : menu aligné sur l'accueil (« Pour qui », auto-diagnostic, burger) */
+.top{max-width:1380px}
+.top nav{align-items:center;gap:0}
+.top nav a,.top .pq>button{padding:9px 11px;border-radius:10px}
+.top .pq{position:relative}
+.top .pq>button{display:inline-flex;align-items:center;gap:6px;font:inherit;color:var(--mut);background:none;border:0;cursor:pointer;white-space:nowrap}
+.top .pq>button svg{width:15px;height:15px;transition:transform .2s}
+.top .pq.ouvert>button svg{transform:rotate(180deg)}
+.top .pq>button:hover,.top .pq.ouvert>button{color:var(--txt);background:rgba(184,166,255,.14)}
+.top .pq-l{display:none;position:absolute;left:0;top:calc(100% + 8px);z-index:70;min-width:250px;flex-direction:column;gap:2px;padding:8px;background:#120C1A;border:1px solid rgba(255,255,255,.14);border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.top .pq.ouvert .pq-l{display:flex}
+.top .pq-l a{color:var(--txt)!important}
+.top .ad-menu{display:none;align-items:center;padding:8px 15px;font-size:14.5px;font-weight:700;border-radius:999px;border:1px solid rgba(184,166,255,.55);color:var(--txt);text-decoration:none;white-space:nowrap}
+.top .ad-menu:hover{background:rgba(184,166,255,.14)}
+.top .burger{display:none}
+.top nav .cta-mob{display:none}
+@media(min-width:900px){.top .ad-menu{display:inline-flex}}
+@media(max-width:1279px){
+.top .right{margin-left:auto;gap:12px}
+.top .burger{display:inline-grid;place-items:center;width:42px;height:42px;flex:none;border:1px solid rgba(255,255,255,.16);border-radius:12px;background:none;color:var(--txt);cursor:pointer;padding:0}
+.top .burger svg{width:22px;height:22px}
+.top .burger .x{display:none}.top.ouvert .burger .x{display:block}.top.ouvert .burger .b{display:none}
+.top.ouvert nav{display:flex;flex-direction:column;align-items:stretch;gap:2px;position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:60;padding:8px;background:#120C1A;border:1px solid rgba(255,255,255,.14);border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.5);font-size:17px;max-height:calc(100vh - 110px);overflow:auto}
+.top.ouvert nav a{padding:14px 16px;color:var(--txt)}
+.top .pq>button{display:none}
+.top .pq-l{display:flex;position:static;min-width:0;padding:0 0 6px;margin-bottom:4px;background:none;border:0;border-bottom:1px solid rgba(255,255,255,.1);border-radius:0;box-shadow:none}
+.top .pq-l::before{content:attr(data-t);font-family:"DM Mono",monospace;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--foot);padding:10px 16px 4px}
+.top.ouvert nav .pq-l a{padding:12px 16px}
+}
+@media(min-width:900px) and (max-width:1279px){.top.ouvert nav{left:auto;width:380px}}
+@media(max-width:899px){
+.top nav .cta-mob{display:flex;flex-direction:column;gap:10px;padding:12px 8px 6px;margin-top:4px;border-top:1px solid rgba(255,255,255,.1)}
+.top.ouvert nav .cta-mob a{display:flex;justify-content:center;align-items:center;gap:9px;padding:14px 16px;border-radius:999px;font-weight:700;font-size:16px;border:1px solid rgba(184,166,255,.55)}
+}
+.halo{position:relative}
+.halo::before{content:"";position:absolute;left:50%;top:0;width:100%;max-width:900px;height:460px;transform:translate(-50%,-30%);background:radial-gradient(closest-side,rgba(142,123,255,.20),rgba(192,75,208,.08) 55%,transparent);pointer-events:none;z-index:-1}
+.entete{padding:72px 0 44px}
+.bandeau+.entete,.w+.entete{padding-top:40px}
+.eyebrow{display:inline-block;color:var(--acc);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
+h1{color:var(--txt);font-size:clamp(36px,6vw,60px);letter-spacing:-.03em;line-height:1.06;margin-bottom:20px}
+.grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.intro{color:var(--mut);font-size:19px;max-width:640px}
+.cartes{display:grid;gap:20px;grid-template-columns:1fr;padding-bottom:64px}
+@media(min-width:900px){.cartes{grid-template-columns:repeat(3,1fr)}}
+.carte{position:relative;display:flex;flex-direction:column;gap:12px;padding:0 26px 28px;overflow:hidden;border-radius:26px;text-decoration:none;background:linear-gradient(180deg,#17121F,#0D0914) padding-box,linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.04)) border-box;border:1.5px solid transparent;transition:transform .15s}
+.carte:hover{transform:translateY(-3px);background:linear-gradient(180deg,#17121F,#0D0914) padding-box,linear-gradient(rgba(150,125,255,.6),rgba(150,125,255,.6)) border-box;box-shadow:0 24px 90px -40px rgba(142,123,255,.55)}
+.vignette{display:block;width:calc(100% + 52px);margin:0 -26px 10px;aspect-ratio:1440/560;height:auto;object-fit:cover}
+.bandeau{display:block;width:100%;height:auto;aspect-ratio:1440/560;object-fit:cover;border-radius:26px;margin-top:28px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.picto{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:rgba(142,123,255,.12);box-shadow:inset 0 0 0 1px rgba(184,166,255,.25)}
+.picto img{width:28px;height:28px}
+.meta{color:var(--foot);font-size:14px}
+.carte h2{color:var(--txt);font-size:22px;letter-spacing:-.015em;line-height:1.25}
+.carte p{color:var(--mut);font-size:16px;line-height:1.55}
+.carte .lire{margin-top:auto;padding-top:6px;color:var(--acc);font-weight:700;font-size:15px}
+.appel{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between;padding:30px 28px;margin-bottom:72px;border-radius:26px;background:linear-gradient(180deg,#17121F,#0D0914) padding-box,linear-gradient(rgba(150,125,255,.6),rgba(150,125,255,.6)) border-box;border:1.5px solid transparent}
+.appel p{color:var(--txt);font-size:21px;font-weight:700;letter-spacing:-.01em;line-height:1.3;max-width:560px}
+.appel .actions{display:flex;flex-wrap:wrap;gap:12px}
+.rss{font-size:14px;color:var(--foot);margin:-48px 0 64px}.rss a{color:var(--foot)}
+.entete .picto{margin-bottom:22px}
+.chapo{color:#D9D0E6;font-size:21px;line-height:1.5}
+article{padding-bottom:16px}
+article h2{color:var(--txt);font-size:26px;letter-spacing:-.018em;line-height:1.25;margin:48px 0 14px}
+article p,article li{color:#C9BFD6}
+article p{margin-bottom:18px}
+article ol,article ul{margin:0 0 22px;padding-left:0;list-style:none;counter-reset:n}
+article li{position:relative;margin-bottom:14px;padding:16px 18px 16px 58px;border-radius:16px;background:rgba(255,255,255,.035);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+article ol li::before{counter-increment:n;content:counter(n);position:absolute;left:16px;top:15px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;color:#fff;background:var(--gd)}
+article ul li::before{content:"";position:absolute;left:24px;top:26px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+article strong{color:var(--txt)}
+article blockquote{border-left:3px solid #B8A6FF;padding:4px 0 4px 18px;margin:0 0 22px;color:#E4DCEE;font-size:19px}
+.auteur{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin:40px 0 28px;padding:26px;border-radius:26px;background:linear-gradient(180deg,#17121F,#0D0914) padding-box,linear-gradient(rgba(150,125,255,.6),rgba(150,125,255,.6)) border-box;border:1.5px solid transparent}
+.auteur img.portrait{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}
+.auteur .qui{flex:1 1 260px}
+.auteur .qui b{display:block;color:var(--txt);font-size:18px}
+.auteur .qui span{color:var(--mut);font-size:15px;line-height:1.5}
+.auteur .actions{display:flex;flex-wrap:wrap;gap:12px;width:100%}
+.suite{padding:8px 0 72px}
+.suite h3{color:var(--acc);font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+.suite .cartes{padding-bottom:0}
+@media(min-width:900px){.suite .cartes{grid-template-columns:repeat(2,1fr)}}
+footer{border-top:1px solid rgba(255,255,255,.08);padding:20px 0 30px;color:var(--foot);font-size:13px}
+footer .fsig{display:flex;align-items:flex-end;gap:14px;padding-top:6px;padding-bottom:22px}
+footer .fsig img{height:24px;width:auto}
+footer .fsig span{font-weight:700;font-size:19px;letter-spacing:-.028em;line-height:1.25;color:var(--txt)}
+footer .bas{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{color:var(--foot)}
+@media(max-width:599px){.entete{padding:48px 0 32px}.chapo{font-size:19px}article li{padding:14px 14px 14px 52px}article ol li::before{left:12px}}
+</style><script src="/assets/consent.js" defer></script>
+</head>
+<body>
+<header class="top"><a href="/en/" aria-label="fxlegal.fr"><img class="logo" src="/assets/logo/fx-logo.svg" alt="fx."></a><nav id="menu-principal"><div class="pq"><button type="button" aria-expanded="false" aria-controls="pq-liste">Who it’s for<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="pq-l" id="pq-liste" data-t="Who it’s for"><a href="/en/">SME leaders</a><a href="/en/cio/">CIOs of mid-sized companies</a><a href="/en/funds/">Funds and family offices</a></div></div><a href="/en/#enjeux">Your challenges</a><a href="/en/#demarrer">Method</a><a href="/en/#travailler">Working together</a><a href="/en/#difference">Background</a><a class="on" href="/en/notes/">Notes</a><div class="cta-mob"><a href="/en/ai-self-assessment/?src=articles">AI self-assessment</a></div></nav><div class="right"><span class="lang"><a href="/articles/adv-saisie-commandes-ia/" hreflang="fr" lang="fr">FR</a> · <b>EN</b></span><a class="ad-menu" href="/en/ai-self-assessment/?src=articles">AI self-assessment</a><a class="btn" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" width="18" height="18"><span>Book 30 minutes</span></a><button class="burger" type="button" aria-label="Open the menu" aria-expanded="false" aria-controls="menu-principal"><svg class="b" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></header><script>(function(){var h=document.querySelector("header.top");if(!h)return;var b=h.querySelector(".burger"),q=h.querySelector(".pq"),qb=q&&q.querySelector("button");function fm(o){h.classList.toggle("ouvert",o);b.setAttribute("aria-expanded",o)}function fq(o){if(!q)return;q.classList.toggle("ouvert",o);qb.setAttribute("aria-expanded",o)}b.addEventListener("click",function(e){e.stopPropagation();fm(!h.classList.contains("ouvert"))});if(qb)qb.addEventListener("click",function(e){e.stopPropagation();fq(!q.classList.contains("ouvert"))});document.addEventListener("click",function(e){if(!h.contains(e.target))fm(false);if(q&&!q.contains(e.target))fq(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape"){fm(false);fq(false)}})})();</script>
+<main class="halo">
+<div class="w"><img class="bandeau" src="/assets/billets/sales-admin-order-entry-ai.jpg" alt="" width="1440" height="560"></div>
+<div class="w etroit entete">
+<p class="eyebrow"><time datetime="2026-12-07">7 December 2026</time> · 4 min read</p>
+<h1>My order desk spends its days retyping orders</h1>
+<p class="chapo">In many distribution and manufacturing SMEs, the order desk retypes orders received by email and PDF every day. AI can read them now. Before plugging it in, you need to know where orders come in and who handles the exceptions.</p></div>
+<article class="w etroit">
+<p>Monday, 8:30 am. The order desk opens the shared inbox: 80 emails since Friday. One customer sends a PDF exported from their ERP, another a photo of a purchase order, a third three lines in the body of an email. Each order is read, then keyed into the ERP by hand. That is where the day goes, and customer calls wait.</p>
+<p>This is not a textbook case. At Legoueix, a French distributor of tools for the energy and water trades, with more than 20 M€ in revenue and over 50,000 purchase orders a year, inside sales reps spent 70% of their time entering orders (<a href="https://cloud.esker.fr/fm/others/fr-esker-ebook-5-lancements-clients-reussis-commandes-clients-web.pdf">case study published by Esker</a>). For a team whose job is to sell, that is almost all of it.</p>
+<h2>Data entry often hides another problem</h2>
+<p>At Vaillant in France, around 130,000 orders a year arrived by fax and were processed by hand by 8 people. Yet their head of administration and operations framed it differently: the need was less about data entry than about getting each order to the right person (<a href="https://cloud.esker.fr/fm/dc/FR-Cas_Client-Vaillant-Commandes_Clients.PDF">Esker case study, in French</a>). I share that view. A misrouted order sits in the wrong inbox, gets lost or ships late. Typing faster changes nothing.</p>
+<p>I lived a version of this at a manufacturer. Orders did not come in through a single channel. Some went through the ERP, some through the sales reps, some through marketing’s tools. As a result, the ERP and the parts the sales teams showed as available did not match. As long as those gaps existed, automating order entry meant copying mismatched data faster.</p>
+<p>That is why I always start with two simple questions. Where do orders come in? And which item master is the reference? One entry point and one list of items, before any tool.</p>
+<h2>What AI actually changes</h2>
+<p>Until recently, automating order intake meant EDI with your large customers, or a reading template for each purchase order format. Smaller customers, the ones who send a different PDF every time, stayed manual.</p>
+<p>Since 2023, an AI model can read a free-form email or PDF, find the customer, the part numbers, the quantities and the requested date, then prepare the order in the ERP. You no longer need one template per customer. That is what puts this within reach of a 30-person company, not just large groups.</p>
+<h2>Three questions before choosing a tool</h2>
+<p>First, I ask what share of your orders is simple. A simple order means a known customer, existing part numbers and a price that matches the price list. If that is most of the volume, the gain is real. If every order is a special case, the tool will only move the work around.</p>
+<p>Next, I ask who handles exceptions at your company, and how they reach that person. An unknown part number, a price that differs from the list, an unusual quantity: all of it must go to a named person, with the original order in front of them.</p>
+<p>Finally, how will you know it works? Before going live, we have the AI process a month of orders that were already entered, and compare with what the order desk did. Until the differences are understood, a person approves every order.</p>
+<h2>The guardrails</h2>
+<p>My rule is simple: the AI never changes a price or a discount. Any difference on a price, a quantity or a part number goes to a person for approval. Every processed order leaves a trail: the document received, what the AI read from it, who approved it. The day one of your customers disputes an order, you find everything in 2 minutes.</p>
+<h2>The order desk stays at the center</h2>
+<p>I am not trying to shrink your team. I take the retyping off its plate so it can spend its time on what no tool does well: answering customers, following up, settling disputes, warning a sales rep when a customer orders less than usual.</p>
+<p>That is where I start: one week of real orders, the list of exceptions, and the person on the order desk who knows them all. The tool comes after.</p>
+<div class="auteur"><img class="portrait" src="/assets/img/fx-portrait.jpg" alt=""><div class="qui"><b>François-Xavier Le Gal</b><span>Fractional head of AI transformation. 25 years between business and tech, in France and abroad.</span></div>
+<div class="actions"><a class="btn" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="">Book 30 minutes</a><a class="btn ghost" href="/en/notes/">All notes</a></div></div>
+</article>
+<section class="w suite"><h3>Read next</h3><div class="cartes"><a class="carte" href="/en/notes/ai-agents-as-customers/"><img class="vignette" src="/assets/billets/ai-agents-as-customers.jpg" alt="" width="1440" height="560" loading="lazy"><span class="meta"><time datetime="2026-11-30">30 November 2026</time> · 3 min read</span><h2>Soon, some of my customers will be agents</h2><p>AI assistants are starting to buy on behalf of their users. For a B2B company, the question is simple: can an agent find your products, get a price and place an order?</p><span class="lire">Read the note →</span></a><a class="carte" href="/en/notes/ai-pilot-around-the-model/"><img class="vignette" src="/assets/billets/ai-pilot-around-the-model.jpg" alt="" width="1440" height="560" loading="lazy"><span class="meta"><time datetime="2026-11-23">23 November 2026</time> · 3 min read</span><h2>Our AI pilot went nowhere</h2><p>When an AI pilot disappoints, the model takes the blame. Most of the time, what was missing was the software around it: tests, limits, a trace.</p><span class="lire">Read the note →</span></a></div></section>
+</main>
+<footer><div class="w fsig"><img src="/assets/logo/fx-logo.svg" alt="fx."><span>An organisation built for your ambitions.</span></div><div class="w bas">
+  <span>François-Xavier Le Gal · Nantes · France · International</span>
+  <span><a href="/en/notes/">Notes</a> · <a href="/en/notes/feed.xml">RSS</a> · <a href="/en/legal/">Legal notice and personal data</a></span>
+</div></footer>
+</body></html>
