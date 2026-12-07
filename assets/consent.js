@@ -24,7 +24,7 @@
     st.textContent='#fx-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#120C1A;color:#E4DCEE;border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:16px 18px;font:14px/1.5 Outfit,system-ui,sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.5)}'
       +'#fx-consent p{margin:0 0 12px}#fx-consent a{color:#B8A6FF}#fx-consent div{display:flex;gap:10px;justify-content:flex-end}'
       +'#fx-consent button{font:inherit;font-weight:700;border-radius:999px;padding:9px 18px;cursor:pointer;border:1px solid rgba(255,255,255,.22);background:transparent;color:#F6F2FA}'
-      +'#fx-consent button[data-c=oui]{border:0;background:linear-gradient(120deg,#33248F,#5E1A7A 48%,#7E1232);color:#fff}';
+      +'#fx-consent button[data-c=oui]{border:0;background:linear-gradient(120deg,#33248F,#4A2190 48%,#5E1A7A);color:#fff}';
     d.appendChild(st);
     d.addEventListener('click',function(e){var c=e.target.getAttribute&&e.target.getAttribute('data-c');if(!c)return;ecrire(c);d.remove();if(c==='oui')gtm();});
     document.body.appendChild(d);
