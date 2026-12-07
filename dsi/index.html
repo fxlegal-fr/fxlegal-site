@@ -25,9 +25,9 @@
 @font-face{font-family:"Outfit";src:url(/assets/fonts/Outfit-Regular.ttf) format("truetype");font-display:swap}
 @font-face{font-family:"Outfit";font-weight:700;src:url(/assets/fonts/Outfit-Bold.ttf) format("truetype");font-display:swap}
 :root{--bg:#07040B;--txt:#F6F2FA;--card-txt:#E4DCEE;--mut:#B9AFC6;--acc:#B8A6FF;--foot:#7A6F88;
- --g:linear-gradient(90deg,#8A68F0,#A58CFF 58%,#C9BCFF);
- --gd:linear-gradient(120deg,#33248F,#4A2190 48%,#5E1A7A);
- --gp:linear-gradient(125deg,#2A1E82,#3F1C80 46%,#56187A)}
+ --g:linear-gradient(90deg,#8A68F0,#C73D76 58%,#AB1F38);
+ --gd:linear-gradient(120deg,#33248F,#5E1A7A 48%,#7E1232);
+ --gp:linear-gradient(125deg,#2A1E82,#56187A 46%,#7E1232)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--bg);scroll-behavior:smooth}
 body{background:var(--bg);color:var(--txt);font-family:"Outfit",system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative}
@@ -587,7 +587,7 @@ html{scroll-padding-top:84px}
 @media(prefers-reduced-motion:reduce){.diag.replie.bulle::after{display:none}}
 </style>
 <style id="rdv-flottant-css">.diag-flottant{bottom:76px}
-.rdv-flottant{position:fixed;right:20px;bottom:20px;z-index:900;display:flex;align-items:center;gap:10px;padding:13px 20px;border-radius:999px;background:linear-gradient(120deg,#33248F,#4A2190 48%,#5E1A7A);color:#fff;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 14px 40px -12px rgba(142,123,255,.6);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s}
+.rdv-flottant{position:fixed;right:20px;bottom:20px;z-index:900;display:flex;align-items:center;gap:10px;padding:13px 20px;border-radius:999px;background:linear-gradient(120deg,#33248F,#5E1A7A 48%,#7E1232);color:#fff;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 14px 40px -12px rgba(142,123,255,.6);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s}
 .rdv-flottant.vu{opacity:1;transform:none;pointer-events:auto}
 .rdv-flottant img{width:20px;height:20px;filter:brightness(0) invert(1)}
 .rdv-flottant:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
@@ -750,7 +750,7 @@ html{scroll-padding-top:84px}
 .top nav.mp .cta-mob{display:flex;flex-direction:column;gap:10px;padding:12px 8px 6px;margin-top:4px;border-top:1px solid rgba(255,255,255,.1)}
 .top.ouvert nav.mp .cta-mob a{display:flex;justify-content:center;align-items:center;gap:9px;padding:14px 16px;border-radius:999px;font-weight:700;font-size:16px;text-align:center}
 .top.ouvert nav.mp .cta-mob a.ad{border:1px solid rgba(184,166,255,.55)}
-.top.ouvert nav.mp .cta-mob a.rdv{background:linear-gradient(120deg,#33248F,#4A2190 48%,#5E1A7A);color:#fff}
+.top.ouvert nav.mp .cta-mob a.rdv{background:linear-gradient(120deg,#33248F,#5E1A7A 48%,#7E1232);color:#fff}
 .top nav.mp .cta-mob img{width:18px;height:18px}
 .top nav.mp .cta-mob a.rdv img{filter:brightness(0) invert(1)}
 }
