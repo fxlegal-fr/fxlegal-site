@@ -1,7 +1,7 @@
 
 @font-face{font-family:"Outfit";src:url(/assets/fonts/Outfit-Regular.ttf) format("truetype");font-display:swap}
 @font-face{font-family:"Outfit";font-weight:700;src:url(/assets/fonts/Outfit-Bold.ttf) format("truetype");font-display:swap}
-:root{--bg:#07040B;--fg:#F6F2FA;--mut:#B9AFC6;--lav:#B8A6FF;--line:rgba(255,255,255,.12);--grad:linear-gradient(90deg,#8A68F0,#C73D76 58%,#AB1F38)}
+:root{--bg:#07040B;--fg:#F6F2FA;--mut:#B9AFC6;--lav:#B8A6FF;--line:rgba(255,255,255,.12);--grad:linear-gradient(90deg,#8A68F0,#A58CFF 58%,#C9BCFF)}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:var(--bg);color:var(--fg);font-family:"Outfit",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
 body{background:radial-gradient(70vmax 60vmax at 95% 0%,rgba(96,40,190,.32),transparent 60%),radial-gradient(70vmax 55vmax at 0% 100%,rgba(84,44,180,.22),transparent 62%),var(--bg)}
@@ -49,7 +49,7 @@ h2{font-size:1.8125em;line-height:1.1;letter-spacing:-.02em;margin-top:.35em}
 .q{font-size:1.3125em;line-height:1.35;letter-spacing:-.01em}
 .who{margin-top:.875em;font-size:.875em;color:var(--mut)}.who b{display:block;color:var(--fg);font-size:1.143em}
 .btn{display:flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:.82em;font-weight:700;font-size:1.0625em;text-decoration:none;color:var(--fg);border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04)}
-.btn.p{border:0;background:linear-gradient(120deg,#33248F,#5E1A7A 48%,#7E1232)}
+.btn.p{border:0;background:linear-gradient(120deg,#33248F,#4A2190 48%,#5E1A7A)}
 .btn img{width:20px;height:20px}
 .hint{position:fixed;bottom:calc(env(safe-area-inset-bottom) + 20px);left:0;right:0;text-align:center;font-size:13px;color:var(--mut);z-index:5}
 .nav{display:none}
