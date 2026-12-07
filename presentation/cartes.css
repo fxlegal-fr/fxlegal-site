@@ -1,7 +1,7 @@
 
 @font-face{font-family:"Outfit";src:url(/assets/fonts/Outfit-Regular.ttf) format("truetype");font-display:swap}
 @font-face{font-family:"Outfit";font-weight:700;src:url(/assets/fonts/Outfit-Bold.ttf) format("truetype");font-display:swap}
-:root{--bg:#07040B;--fg:#F6F2FA;--mut:#B9AFC6;--lav:#B8A6FF;--line:rgba(255,255,255,.12);--grad:linear-gradient(120deg,#8E7BFF,#C04BD0 55%,#F0587A)}
+:root{--bg:#07040B;--fg:#F6F2FA;--mut:#B9AFC6;--lav:#B8A6FF;--line:rgba(255,255,255,.12);--grad:linear-gradient(90deg,#8A68F0,#C73D76 58%,#AB1F38)}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;overflow:hidden;overscroll-behavior:none;background:var(--bg);color:var(--fg);font-family:"Outfit",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
 body{background:radial-gradient(70vmax 60vmax at 95% 0%,rgba(96,40,190,.32),transparent 60%),radial-gradient(70vmax 55vmax at 0% 100%,rgba(84,44,180,.22),transparent 62%),var(--bg)}
