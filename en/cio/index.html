@@ -785,6 +785,7 @@ html{scroll-padding-top:84px}
       <button type="button" data-q="Business apps nobody maintains?" data-faq="2">Business apps nobody maintains?</button>
       <button type="button" data-q="What about the EU AI Act?" data-faq="4">What about the EU AI Act?</button>
       <button type="button" data-q="What happens to our data?" data-faq="5">What happens to our data?</button>
+      <button type="button" data-q="AI on our own servers?" data-faq="6">AI on our own servers?</button>
     </div>
     <input type="text" name="site_web" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
       <p class="note" id="diag-n">Answers come from this page: your message is neither sent nor stored.</p>
@@ -905,6 +906,7 @@ html{scroll-padding-top:84px}
     <details><summary>Which tool do you train people on?</summary><p>None in particular: on each team’s real cases, with the tools you have chosen. The champion leaves with a use in service, not a slide deck.</p></details>
     <details><summary>What about the EU AI Act?</summary><p>It requires you to build AI literacy among your staff. The foundation for everyone and the champions’ programme feed your training record. I don’t replace your DPO or your legal counsel.</p></details>
     <details><summary>What happens to our data?</summary><p>It stays in your databases, with your hosting provider. If an external AI model is used, you choose it beforehand, and its contract rules out training on your data, limits retention and provides for reversibility.</p></details>
+    <details><summary>Can we run AI in-house, on our own servers?</summary><p>It rarely pays off. A large model needs expensive machines that only pay for themselves if they run around the clock. It makes sense for data that must never leave your walls, or for a volume that keeps those machines busy full time. Otherwise, a hosting provider, a European one if you prefer, costs less. Either way, we check who operates it, under which jurisdiction, and how to get out.</p></details>
     <details><summary>How much does it cost?</summary><p>The diagnostic has a fixed price. After that, a monthly fee, in three-month engagements. Terms are discussed after a first call.</p></details>
   </div>
 </div></section>
@@ -962,9 +964,10 @@ html{scroll-padding-top:84px}
     [/maintain|maintenance|technical debt/i, 'faq', 2],
     [/shadow|secret|hidden|underground|no rules|without rules|ban|consumer/i, 'situ', 0],
     [/train(ing)?|which tool|learn/i, 'faq', 3],
+    [/in.?house|our (own )?servers|on.?prem|locally|sovereign|self.?host/i, 'faq', 6],
     [/ai act|regulation|europe|complian|\bdpo\b|legal/i, 'faq', 4],
     [/data|gdpr|privacy|confidential|host/i, 'faq', 5],
-    [/cost|price|pricing|fee|budget|how much|rate/i, 'faq', 6],
+    [/cost|price|pricing|fee|budget|how much|rate/i, 'faq', 7],
     [/where|inventory|chatgpt|copilot/i, 'situ', 0],
     [/apps?|business teams?|no.?code|low.?code|api|bottleneck|review/i, 'situ', 1],
     [/usage|adoption|champion|manager/i, 'situ', 2],
