@@ -785,6 +785,7 @@ html{scroll-padding-top:84px}
       <button type="button" data-q="Des applis métier non maintenues ?" data-faq="2">Des applis métier non maintenues&nbsp;?</button>
       <button type="button" data-q="Et le règlement européen ?" data-faq="4">Et le règlement européen&nbsp;?</button>
       <button type="button" data-q="Que deviennent nos données ?" data-faq="5">Que deviennent nos données&nbsp;?</button>
+      <button type="button" data-q="L’IA sur nos serveurs ?" data-faq="6">L’IA sur nos serveurs&nbsp;?</button>
     </div>
     <input type="text" name="site_web" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
       <p class="note" id="diag-n">Les réponses viennent de cette page&nbsp;: votre message n’est ni envoyé ni enregistré.</p>
@@ -905,6 +906,7 @@ html{scroll-padding-top:84px}
     <details><summary>Vous formez à quel outil&nbsp;?</summary><p>À aucun en particulier&nbsp;: aux cas réels de chaque équipe, sur les outils que vous avez retenus. Le référent repart avec un usage en service, pas avec un support de cours.</p></details>
     <details><summary>Et le règlement européen sur l’IA&nbsp;?</summary><p>Il demande de développer la maîtrise de l’IA de votre personnel. Le socle pour tous et le parcours des référents alimentent votre registre des formations. Je ne remplace ni votre DPO ni votre juriste.</p></details>
     <details><summary>Que deviennent nos données&nbsp;?</summary><p>Elles restent dans vos bases, chez votre hébergeur. Si un modèle d’IA externe est utilisé, vous le choisissez avant, et son contrat exclut l’entraînement sur vos données, limite leur conservation et prévoit la réversibilité.</p></details>
+    <details><summary>Peut-on faire tourner l’IA chez nous, sur nos serveurs&nbsp;?</summary><p>C’est rarement rentable. Un grand modèle demande des machines coûteuses, qui ne paient que si elles tournent en continu. Cela se justifie pour des données qui ne doivent jamais sortir de vos murs, ou pour un volume qui occupe ces machines à plein temps. Sinon, un hébergeur, européen si vous le souhaitez, revient moins cher. Dans les deux cas, on vérifie qui l’exploite, sous quel droit, et comment en sortir.</p></details>
     <details><summary>Combien cela coûte-t-il&nbsp;?</summary><p>Le diagnostic est à prix fixe. La suite se fait au forfait mensuel, par missions de trois mois. Les conditions se discutent après un premier échange.</p></details>
   </div>
 </div></section>
@@ -963,9 +965,10 @@ html{scroll-padding-top:84px}
     [/maintien|maintenir|maintenance|dette/i, 'faq', 2],
     [/shadow|en cachette|cach[ée]|sauvage|sans cadre|interdi|grand public/i, 'situ', 0],
     [/form(er|ation)|quel outil|apprend/i, 'faq', 3],
+    [/chez nous|nos (propres )?serveurs|on.?premise|en local|sur site|souverain|installer/i, 'faq', 6],
     [/r[èe]glement|ai act|europ|conformit|\bdpo\b|juridique/i, 'faq', 4],
     [/donn[ée]es|rgpd|confidenti|h[ée]berg/i, 'faq', 5],
-    [/co[ûu]t|prix|tarif|budget|combien|honoraires/i, 'faq', 6],
+    [/co[ûu]t|prix|tarif|budget|combien|honoraires/i, 'faq', 7],
     [/o[ùu] (sont|est)|inventaire|chatgpt|copilot/i, 'situ', 0],
     [/appli|m[ée]tiers?|no.?code|low.?code|api|goulot|valider/i, 'situ', 1],
     [/licence|usage|adoption|r[ée]f[ée]rent|manager/i, 'situ', 2],
