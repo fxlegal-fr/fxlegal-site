@@ -821,6 +821,40 @@ html{scroll-padding-top:84px}
 </style>
 <style id="lire-cas">.lire-cas{color:var(--acc);font-weight:700;white-space:nowrap}</style>
 <style id="billets-css">.billets-accueil{list-style:none;margin-top:24px;max-width:820px}.billets-accueil li{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;padding:18px 0;border-top:1px solid rgba(255,255,255,.1)}.billets-accueil li:last-child{border-bottom:1px solid rgba(255,255,255,.1)}.billets-accueil time{color:var(--mut);font-size:14px;min-width:130px}.billets-accueil a{color:#F6F2FA;font-weight:700;font-size:19px;text-decoration:none;flex:1 1 300px}.billets-accueil a:hover{color:var(--acc)}.billets-tous{margin-top:18px}.billets-tous a{color:var(--acc);font-weight:700;text-decoration:none}</style>
+<style id="contact-etapes">
+.etapes{margin-top:26px;max-width:560px;padding:24px 22px 22px}
+.etapes .num{font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.etapes .barre{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 18px}
+.etapes .barre i{height:4px;border-radius:4px;background:rgba(255,255,255,.12);transition:background .25s}
+.etapes .barre i.on{background:var(--g)}
+.etapes h3{font-size:clamp(21px,2.4vw,25px);line-height:1.25;font-weight:700;margin-bottom:16px}
+.etapes .pas{display:none}.etapes .pas.on{display:block;animation:pasIn .25s ease}
+@keyframes pasIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.etapes .choix{display:grid;gap:10px}
+.etapes .choix button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;font:inherit;font-size:17px;color:var(--txt);background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 16px;cursor:pointer;transition:border-color .15s,background .15s}
+.etapes .choix button small{display:block;color:var(--mut);font-size:14px;margin-top:2px}
+.etapes .choix button:hover,.etapes .choix button:focus-visible{border-color:rgba(150,125,255,.7);outline:none}
+.etapes .choix button[aria-pressed=true]{background:var(--gd);border-color:transparent}
+.etapes .choix button[aria-pressed=true]::after{content:"✓";font-weight:700}
+.etapes .champs{display:grid;gap:10px}
+@media(min-width:600px){.etapes .champs .duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
+.etapes .champs .duo{display:grid;gap:10px}
+.etapes input{width:100%;font:inherit;font-size:17px;color:var(--txt);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:13px 14px}
+.etapes input::placeholder{color:#8F84A0}
+.etapes input:focus{outline:none;border-color:var(--acc)}
+.etapes input[aria-invalid=true]{border-color:#E5677F}
+.etapes .envoyer{width:100%;justify-content:center;margin-top:4px;border:0;cursor:pointer;font-family:inherit}
+.etapes .envoyer[disabled]{opacity:.6;cursor:wait}
+.etapes .bas{display:flex;justify-content:space-between;align-items:center;margin-top:14px}.etapes .bas:has(.retour[hidden]):has(.msg:empty){display:none}
+.etapes .retour{background:none;border:0;color:var(--mut);font:inherit;font-size:15px;cursor:pointer;padding:0}
+.etapes .retour:hover{color:var(--txt)}
+.etapes .msg{color:#F29AAC;font-size:15px;min-height:0}
+.etapes .rgpd{color:var(--foot);font-size:13px;line-height:1.45;margin-top:12px}
+.etapes .rgpd a{color:var(--mut)}
+.etapes .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.etapes .fini{display:none;text-align:left}.etapes.envoye .fini{display:block}.etapes.envoye .tete,.etapes.envoye .pas,.etapes.envoye .bas{display:none}
+.etapes .fini h3{margin-bottom:8px}.etapes .fini p{color:var(--mut)}
+</style>
 </head>
 <body>
 
@@ -996,9 +1030,22 @@ if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'
     <h2>Faisons le point en 30 minutes</h2>
     <p class="lead">Un premier échange sur vos priorités, sans engagement. Vous en repartez avec une première piste concrète.</p>
     
-    <div class="ctas" style="margin-top:26px"><a class="btn main" href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="" style="filter:brightness(0) invert(1)">Choisir un créneau</a></div>
+    <form class="card etapes" id="etapes" novalidate aria-label="Être rappelé en trois questions">
+      <div class="tete"><p class="num" aria-live="polite">Étape <b>1</b> sur 3</p><div class="barre" aria-hidden="true"><i class="on"></i><i></i><i></i></div></div>
+      <div class="pas on" data-pas="1"><h3>Sur quoi voulez-vous avancer&nbsp;?</h3><div class="choix" data-champ="besoin"><button type="button" data-v="processus" aria-pressed="false"><span>Des processus qui patinent<small>devis, commandes, marge par affaire</small></span></button><button type="button" data-v="ia" aria-pressed="false"><span>Mettre l’IA au travail<small>là où elle rapporte</small></span></button><button type="button" data-v="coo" aria-pressed="false"><span>Renforcer la direction des opérations<small>un COO à temps partagé</small></span></button><button type="button" data-v="autre" aria-pressed="false"><span>Autre chose<small>on en parle au téléphone</small></span></button></div></div>
+      <div class="pas" data-pas="2"><h3>C’est pour quand&nbsp;?</h3><div class="choix" data-champ="echeance"><button type="button" data-v="mois" aria-pressed="false">Ce mois-ci</button><button type="button" data-v="trimestre" aria-pressed="false">Ce trimestre</button><button type="button" data-v="info" aria-pressed="false">Je me renseigne</button></div></div>
+      <div class="pas" data-pas="3"><h3>Votre numéro, pour que je vous rappelle</h3><div class="champs">
+        <div class="duo"><input type="text" name="nom" autocomplete="name" maxlength="120" placeholder="Prénom et nom" aria-label="Prénom et nom"><input type="text" name="societe" autocomplete="organization" maxlength="120" placeholder="Société" aria-label="Société"></div>
+        <input type="tel" name="joindre" autocomplete="tel" maxlength="160" placeholder="Téléphone (ou mail)" aria-label="Téléphone (ou mail)">
+        <div class="hp" aria-hidden="true"><input type="text" name="site_web" tabindex="-1" autocomplete="off"></div>
+        <button type="submit" class="btn main envoyer">Être rappelé</button>
+      </div><p class="rgpd">Je vous recontacte à ce sujet, rien d’autre. Ces informations ne sont ni vendues ni partagées, et sont conservées 3 ans au plus. <a href="/mentions/">Données personnelles</a></p></div>
+      <div class="bas"><button type="button" class="retour" hidden>← Retour</button><p class="msg" role="alert"></p></div>
+      <div class="fini" aria-live="polite"><h3>C’est noté, <span class="fprenom"></span>.</h3><p>Je vous rappelle au plus vite. Vous pouvez aussi réserver directement un créneau dans mon agenda.</p></div>
+    </form>
     <p class="ou">Ou directement</p>
     <div class="links">
+      <a href="https://calendar.app.google/ik41pcP1CtoXp9d7A" target="_blank" rel="noopener"><img src="/assets/pictos/calendar.svg" alt="">choisir un créneau dans mon agenda</a>
       <a href="mailto:fx@fxlegal.fr"><img src="/assets/pictos/letter.svg" alt="">fx@fxlegal.fr</a>
       <a href="https://www.linkedin.com/in/fxlegal" target="_blank" rel="noopener"><img src="/assets/pictos/link-round-angle.svg" alt="">linkedin.com/in/fxlegal</a>
       <a href="https://wa.me/33680598485?text=Bonjour%20Fran%C3%A7ois-Xavier%2C%20je%20vous%20%C3%A9cris%20depuis%20votre%20site." target="_blank" rel="noopener"><img src="/assets/pictos/chat-round.svg" alt="">m’écrire sur WhatsApp</a>
@@ -1482,5 +1529,49 @@ addEventListener('load', function () {
   c.open = true;
   setTimeout(function () { var t = c.closest('.onglets-v') || c; scrollTo(0, t.getBoundingClientRect().top + scrollY - 96); }, 60);
 });
+</script><script id="contact-etapes-js">
+/* Formulaire de contact en 3 étapes (21/12) : une question à la fois, puis action « contact » au script Google (Contact.gs). */
+(function(){
+  var f=document.getElementById('etapes'); if(!f) return;
+  var ENDPOINT='https://script.google.com/macros/s/AKfycbwdddYYDbGJyHZjcldpZf21HN1JpkNsdoru0yGUDDjxxl5FdFuUmSDpTWBEpRS5LJSJ2w/exec', t0=Date.now(), pas=1, rep={};
+  var src=(new URLSearchParams(location.search).get('src')||'direct').slice(0,30).replace(/[^\w-]/g,'');
+  var num=f.querySelector('.num'), barres=f.querySelectorAll('.barre i'), retour=f.querySelector('.retour'), msg=f.querySelector('.msg');
+  function aller(n){
+    pas=n; msg.textContent='';
+    f.querySelectorAll('.pas').forEach(function(p){p.classList.toggle('on',+p.dataset.pas===n);});
+    barres.forEach(function(b,i){b.classList.toggle('on',i<n);});
+    num.innerHTML='Étape <b>{n}</b> sur 3'.replace('{n}',n);
+    retour.hidden=n===1;
+    if(n===3){var i=f.elements.nom; if(window.matchMedia('(min-width:600px)').matches) i.focus({preventScroll:true});}
+  }
+  f.querySelectorAll('.choix').forEach(function(c){
+    c.addEventListener('click',function(ev){
+      var b=ev.target.closest('button'); if(!b) return;
+      c.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      rep[c.dataset.champ]=b.dataset.v;
+      setTimeout(function(){aller(pas+1);},220);
+    });
+  });
+  retour.addEventListener('click',function(){if(pas>1) aller(pas-1);});
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault(); msg.textContent='';
+    var nom=f.elements.nom.value.trim(), soc=f.elements.societe.value.trim(), j=f.elements.joindre.value.trim();
+    var okNom=nom.length>1, okJ=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(j)||/^[+0-9][0-9 .()\-]{7,}$/.test(j);
+    f.elements.nom.setAttribute('aria-invalid',okNom?'false':'true'); f.elements.joindre.setAttribute('aria-invalid',okJ?'false':'true');
+    if(!okNom){msg.textContent='Indiquez votre nom.';f.elements.nom.focus();return;}
+    if(!okJ){msg.textContent='Indiquez un numéro de téléphone ou un mail valide.';f.elements.joindre.focus();return;}
+    var btn=f.querySelector('.envoyer'); btn.disabled=true;
+    var data={action:'contact',besoin:rep.besoin,echeance:rep.echeance,nom:nom,societe:soc,joindre:j,lang:'fr',source:'contact-'+src,site_web:f.elements.site_web.value,duree_ms:Date.now()-t0};
+    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)})
+      .then(function(r){return r.json();})
+      .then(function(o){
+        if(!o||!o.ok) throw new Error('refus');
+        f.querySelector('.fprenom').textContent=nom.split(/\s+/)[0];
+        f.classList.add('envoye');
+        if(window.dataLayer) window.dataLayer.push({event:'contact_rappel',besoin:rep.besoin,echeance:rep.echeance});
+      })
+      .catch(function(){msg.textContent='L’envoi n’a pas abouti. Écrivez-moi à fx@fxlegal.fr ou réservez un créneau.';btn.disabled=false;});
+  });
+})();
 </script></body>
 </html>
